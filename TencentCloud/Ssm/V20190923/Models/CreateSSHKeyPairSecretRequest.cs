@@ -25,42 +25,52 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+        /// <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// ID of the project to which the created SSH key belongs.
+        /// <p>ID of the project to which the SSH key pair belongs after creation.</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
-        /// Description, such as what it is used for. It contains up to 2,048 bytes.
+        /// <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// Specifies a KMS CMK to encrypt the secret.
-        /// If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-        /// You can also specify a custom KMS CMK created in the same region for encryption.
+        /// <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
         /// </summary>
         [JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
-        /// List of tags.
+        /// <p>Tag list.</p>
         /// </summary>
         [JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+        /// <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
         /// </summary>
         [JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }
+
+        /// <summary>
+        /// <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+        /// </summary>
+        [JsonProperty("KmsHsmClusterId")]
+        public string KmsHsmClusterId{ get; set; }
+
+        /// <summary>
+        /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [JsonProperty("EncryptType")]
+        public ulong? EncryptType{ get; set; }
 
 
         /// <summary>
@@ -74,6 +84,8 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "SSHKeyName", this.SSHKeyName);
+            this.SetParamSimple(map, prefix + "KmsHsmClusterId", this.KmsHsmClusterId);
+            this.SetParamSimple(map, prefix + "EncryptType", this.EncryptType);
         }
     }
 }

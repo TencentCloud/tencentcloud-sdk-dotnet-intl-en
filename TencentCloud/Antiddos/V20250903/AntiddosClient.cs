@@ -28,7 +28,7 @@ namespace TencentCloud.Antiddos.V20250903
 
        private const string endpoint = "antiddos.intl.tencentcloudapi.com";
        private const string version = "2025-09-03";
-       private const string sdkVersion = "SDK_NET_3.0.1437";
+       private const string sdkVersion = "SDK_NET_3.0.1438";
 
         /// <summary>
         /// Client constructor.
@@ -119,6 +119,27 @@ namespace TencentCloud.Antiddos.V20250903
         }
 
         /// <summary>
+        /// <p>This API is used to query the details of L3/4 DDoS protection policies under a protection instance by instance ID.</p>
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDDoSProtectionPolicyRequest"/></param>
+        /// <returns><see cref="DescribeDDoSProtectionPolicyResponse"/></returns>
+        public Task<DescribeDDoSProtectionPolicyResponse> DescribeDDoSProtectionPolicy(DescribeDDoSProtectionPolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeDDoSProtectionPolicyResponse>(req, "DescribeDDoSProtectionPolicy");
+        }
+
+        /// <summary>
+        /// <p>This API is used to query the details of L3/4 DDoS protection policies under a protection instance by instance ID.</p>
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDDoSProtectionPolicyRequest"/></param>
+        /// <returns><see cref="DescribeDDoSProtectionPolicyResponse"/></returns>
+        public DescribeDDoSProtectionPolicyResponse DescribeDDoSProtectionPolicySync(DescribeDDoSProtectionPolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeDDoSProtectionPolicyResponse>(req, "DescribeDDoSProtectionPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// <p>This API is used to query the protected resources bound to a protection instance by the protection instance ID. Pagination and filtering by resource type are supported.</p>
         /// </summary>
         /// <param name="req"><see cref="DescribeProtectionResourcesRequest"/></param>
@@ -178,6 +199,27 @@ namespace TencentCloud.Antiddos.V20250903
         public DescribeResourceProtectionsResponse DescribeResourceProtectionsSync(DescribeResourceProtectionsRequest req)
         {
             return InternalRequestAsync<DescribeResourceProtectionsResponse>(req, "DescribeResourceProtections")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// <p>This API is used to modify the L3/4 DDoS protection policy of a protection instance by the protection instance ID.</p>
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDDoSProtectionPolicyRequest"/></param>
+        /// <returns><see cref="ModifyDDoSProtectionPolicyResponse"/></returns>
+        public Task<ModifyDDoSProtectionPolicyResponse> ModifyDDoSProtectionPolicy(ModifyDDoSProtectionPolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyDDoSProtectionPolicyResponse>(req, "ModifyDDoSProtectionPolicy");
+        }
+
+        /// <summary>
+        /// <p>This API is used to modify the L3/4 DDoS protection policy of a protection instance by the protection instance ID.</p>
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDDoSProtectionPolicyRequest"/></param>
+        /// <returns><see cref="ModifyDDoSProtectionPolicyResponse"/></returns>
+        public ModifyDDoSProtectionPolicyResponse ModifyDDoSProtectionPolicySync(ModifyDDoSProtectionPolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyDDoSProtectionPolicyResponse>(req, "ModifyDDoSProtectionPolicy")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

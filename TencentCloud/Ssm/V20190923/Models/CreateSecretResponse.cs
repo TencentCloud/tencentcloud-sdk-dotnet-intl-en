@@ -25,27 +25,25 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the new Secret.
+        /// <p>Name of the newly created credential.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// ID of the new Secret version.
+        /// <p>Newly created credential version.</p>
         /// </summary>
         [JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
-        /// Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-        /// Note: This field may return `null`, indicating that no valid value was found.
+        /// <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
         /// </summary>
         [JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// Return message of tag operation.
-        /// Note: This field may return `null`, indicating that no valid value was found.
+        /// <p>Return message of the tag operation</p>
         /// </summary>
         [JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }

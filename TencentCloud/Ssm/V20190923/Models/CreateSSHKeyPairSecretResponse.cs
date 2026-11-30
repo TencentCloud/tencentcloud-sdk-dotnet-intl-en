@@ -25,33 +25,31 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the created secret.
+        /// <p>Name of the created credential.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// ID of the created SSH key.
+        /// <p>ID of the created SSH key.</p>
         /// </summary>
         [JsonProperty("SSHKeyID")]
         public string SSHKeyID{ get; set; }
 
         /// <summary>
-        /// Name of the created SSH key.
+        /// <p>Name of the created SSH key.</p>
         /// </summary>
         [JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }
 
         /// <summary>
-        /// Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
         /// </summary>
         [JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// Tag return message.
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Return message for tag operation.</p>
         /// </summary>
         [JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }

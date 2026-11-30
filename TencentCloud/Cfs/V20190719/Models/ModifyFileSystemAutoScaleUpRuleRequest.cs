@@ -25,25 +25,25 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+        /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Threshold for triggering scaling. Value range: 10-90
+        /// Scale-up threshold. The valid range is 10–90.
         /// </summary>
         [JsonProperty("ScaleUpThreshold")]
         public ulong? ScaleUpThreshold{ get; set; }
 
         /// <summary>
-        /// Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+        /// Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
         /// </summary>
         [JsonProperty("TargetThreshold")]
         public ulong? TargetThreshold{ get; set; }
 
         /// <summary>
-        /// Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+        /// Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
         /// </summary>
         [JsonProperty("Status")]
         public ulong? Status{ get; set; }

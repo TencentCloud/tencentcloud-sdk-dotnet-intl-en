@@ -25,13 +25,13 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Permission group ID
+        /// Permission Group ID
         /// </summary>
         [JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
-        /// File system ID
+        /// File System ID
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }

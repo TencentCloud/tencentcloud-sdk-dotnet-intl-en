@@ -25,27 +25,25 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the Secret.
+        /// <p>Credential name.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// ID of the Secret version.
+        /// <p>Version number of the credential.</p>
         /// </summary>
         [JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
-        /// When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-        /// Either `SecretBinary` or `SecretString` cannot be empty.
+        /// <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
         /// </summary>
         [JsonProperty("SecretBinary")]
         public string SecretBinary{ get; set; }
 
         /// <summary>
-        /// When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-        /// Either `SecretBinary` or `SecretString` cannot be empty.
+        /// <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
         /// </summary>
         [JsonProperty("SecretString")]
         public string SecretString{ get; set; }

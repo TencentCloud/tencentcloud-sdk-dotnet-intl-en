@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+        /// <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
         /// </summary>
         [JsonProperty("RegionZones")]
         public AvailableRegion[] RegionZones{ get; set; }

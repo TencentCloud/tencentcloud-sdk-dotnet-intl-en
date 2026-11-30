@@ -25,19 +25,19 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+        /// Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
-        /// Start time, format "YYYY-MM-DD hh:MM:ss".
+        /// Start time in the format of "YYYY-MM-DD hh:mm:ss".
         /// </summary>
         [JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// End time, format "YYYY-MM-DD hh:MM:ss".
+        /// End time in the format of "YYYY-MM-DD hh:mm:ss".
         /// </summary>
         [JsonProperty("EndTime")]
         public string EndTime{ get; set; }

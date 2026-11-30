@@ -25,50 +25,50 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+        /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Snapshot ID.
+        /// Snapshot ID
         /// </summary>
         [JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
-        /// Paging start position, defaults to 0.
+        /// Pagination offset. Default value: 0.
         /// </summary>
         [JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// Page length. default value 20.
+        /// Page size. Default value: 20.
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// Filter criteria
-        /// SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-        /// <br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-        /// <br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-        /// <br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-        /// <br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-        /// <br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-        /// <br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+        /// Filter criteria.
+        /// <br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+        /// <br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+        /// <br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+        /// <br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+        /// <br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+        /// <br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+        /// <br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
         /// </summary>
         [JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
-        /// Sort by creation time to obtain value.
+        /// Sort by creation time.
         /// </summary>
         [JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
-        /// Sorting order; ascending or descending order.
+        /// Sort order: ascending or descending.
         /// </summary>
         [JsonProperty("Order")]
         public string Order{ get; set; }

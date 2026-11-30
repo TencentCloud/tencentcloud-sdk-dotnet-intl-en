@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Permission group ID
+        /// Permission Group ID
         /// </summary>
         [JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
@@ -37,13 +37,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// Client IP or IP range allowed for access
+        /// Accessible Client IPs or IP Ranges
         /// </summary>
         [JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// Read & write permission
+        /// Read-write permission
         /// </summary>
         [JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }

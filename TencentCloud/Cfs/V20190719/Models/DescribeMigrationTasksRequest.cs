@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// The pagination offset. Default value: 0.
+        /// Page offset. Default value: 0
         /// </summary>
         [JsonProperty("Offset")]
         public long? Offset{ get; set; }
@@ -37,7 +37,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <br><li> taskId Filters by [migration task id]. type: String required: no<br></li><br><li> taskName does fuzzy search filtering by [migration task name]. type: String required: no the maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>.
+        /// <br><li> taskId: Filters by migration task id. Type: String. Optional: No<br></li><br><li> taskName: Filters by migration task name with fuzzy search. Type: String. Optional: No. The maximum number of Filters per request is 10, and the maximum number of Filter.Values is 100.</li>
         /// </summary>
         [JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }

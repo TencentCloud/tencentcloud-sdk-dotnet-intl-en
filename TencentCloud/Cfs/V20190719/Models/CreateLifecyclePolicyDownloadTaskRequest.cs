@@ -31,7 +31,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+        /// Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }

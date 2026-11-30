@@ -25,38 +25,37 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// IP address of the file system
+        /// File System IP Address
         /// </summary>
         [JsonProperty("CfsVip")]
         public string CfsVip{ get; set; }
 
         /// <summary>
-        /// Client IP
+        /// Client IP Address
         /// </summary>
         [JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
-        /// File system VPCID
+        /// VPCID That File System Belongs to
         /// </summary>
         [JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-        /// ](https://www.tencentcloud.com/zh/document/product/582/50830)
+        /// AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// AZ name
+        /// AZ Chinese name.
         /// </summary>
         [JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
-        /// Path in which the file system is mounted to the client
+        /// Path Information About File System Mounted to the Client
         /// </summary>
         [JsonProperty("MountDirectory")]
         public string MountDirectory{ get; set; }

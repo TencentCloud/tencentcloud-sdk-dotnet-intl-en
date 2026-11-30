@@ -43,7 +43,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// Lifecycle management policy list.
+        /// List of lifecycle management policies.
         /// </summary>
         [JsonProperty("LifecyclePolicies")]
         public LifecyclePolicy[] LifecyclePolicies{ get; set; }

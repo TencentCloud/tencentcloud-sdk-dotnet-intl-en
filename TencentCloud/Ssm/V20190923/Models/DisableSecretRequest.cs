@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the Secret to be disabled.
+        /// Specifies the name of the secret to disable.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }

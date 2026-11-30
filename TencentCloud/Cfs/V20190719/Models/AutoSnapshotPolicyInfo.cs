@@ -31,7 +31,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
-        /// Snapshot policy name.
+        /// Snapshot policy name
         /// </summary>
         [JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
@@ -43,37 +43,37 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// Number of bound file systems
+        /// Number of Associated File Systems
         /// </summary>
         [JsonProperty("FileSystemNums")]
         public ulong? FileSystemNums{ get; set; }
 
         /// <summary>
-        /// The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+        /// Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
         /// </summary>
         [JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
-        /// The hour of a day at which to regularly back up the snapshot
+        /// Hour for scheduled snapshot backups
         /// </summary>
         [JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
-        /// Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+        /// Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
         /// </summary>
         [JsonProperty("IsActivated")]
         public ulong? IsActivated{ get; set; }
 
         /// <summary>
-        /// Next time to trigger snapshot
+        /// Next snapshot trigger time
         /// </summary>
         [JsonProperty("NextActiveTime")]
         public string NextActiveTime{ get; set; }
 
         /// <summary>
-        /// Snapshot policy status. available represents normal status. only status here.
+        /// Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
@@ -85,45 +85,43 @@ namespace TencentCloud.Cfs.V20190719.Models
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// Retention period
+        /// Retention period.
         /// </summary>
         [JsonProperty("AliveDays")]
         public ulong? AliveDays{ get; set; }
 
         /// <summary>
-        /// Region
+        /// Region.
         /// </summary>
         [JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
-        /// File system information
+        /// File System Information
         /// </summary>
         [JsonProperty("FileSystems")]
         public FileSystemByPolicy[] FileSystems{ get; set; }
 
         /// <summary>
-        /// The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
         /// </summary>
         [JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
-        /// The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
         /// </summary>
         [JsonProperty("IntervalDays")]
         public ulong? IntervalDays{ get; set; }
 
         /// <summary>
-        /// Snapshot retention time for cross-region replication, in days.
+        /// Retention period of cross-region snapshot replication, in days.
         /// </summary>
         [JsonProperty("CrossRegionsAliveDays")]
         public ulong? CrossRegionsAliveDays{ get; set; }
 
         /// <summary>
-        /// Snapshot policy tag.
+        /// Snapshot policy tag
         /// </summary>
         [JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }

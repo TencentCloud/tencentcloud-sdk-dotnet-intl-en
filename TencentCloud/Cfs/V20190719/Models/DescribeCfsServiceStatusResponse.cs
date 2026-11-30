@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Current status of the CFS service for this user. Valid values: none (not activated), creating (activating), created (activated)
+        /// The current status of the user's CFS service. "none" indicates Not Activated; "creating" indicates Being Activated; "created" indicates Activated.
         /// </summary>
         [JsonProperty("CfsServiceStatus")]
         public string CfsServiceStatus{ get; set; }

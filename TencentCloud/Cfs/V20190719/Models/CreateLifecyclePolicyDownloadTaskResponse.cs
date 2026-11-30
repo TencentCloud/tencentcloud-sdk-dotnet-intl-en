@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Download path.
+        /// Download path
         /// </summary>
         [JsonProperty("DownloadAddress")]
         public string DownloadAddress{ get; set; }

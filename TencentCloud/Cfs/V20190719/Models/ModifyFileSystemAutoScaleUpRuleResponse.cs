@@ -25,25 +25,25 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID
+        /// File System ID
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Rule status 0: turn off, 1: turn on.
+        /// Rule status. 0: Disabled; 1: Enabled.
         /// </summary>
         [JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// Expansion threshold. value range: 10-90.
+        /// Scale-up threshold. The valid range is 10–90.
         /// </summary>
         [JsonProperty("ScaleUpThreshold")]
         public ulong? ScaleUpThreshold{ get; set; }
 
         /// <summary>
-        /// Reach the threshold after expansion. value range: [10-90].
+        /// Threshold reached after scale-up. The valid range is 10–90.
         /// </summary>
         [JsonProperty("TargetThreshold")]
         public ulong? TargetThreshold{ get; set; }

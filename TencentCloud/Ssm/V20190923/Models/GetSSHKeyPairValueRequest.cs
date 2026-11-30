@@ -25,13 +25,13 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Secret name. This field is only valid for SSH key secrets.
+        /// Secret name. This secret can only be of the SSH key pair secret type.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// ID of the key pair, which is the unique identifier of the key pair in the CVM.
+        /// SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
         /// </summary>
         [JsonProperty("SSHKeyId")]
         public string SSHKeyId{ get; set; }

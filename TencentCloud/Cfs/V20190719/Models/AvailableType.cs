@@ -31,19 +31,19 @@ namespace TencentCloud.Cfs.V20190719.Models
         public AvailableProtoStatus[] Protocols{ get; set; }
 
         /// <summary>
-        /// <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+        /// <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+        /// <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
         /// </summary>
         [JsonProperty("Prepayment")]
         public bool? Prepayment{ get; set; }
 
         /// <summary>
-        /// <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+        /// <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
         /// </summary>
         [JsonProperty("Version")]
         public string Version{ get; set; }

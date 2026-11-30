@@ -25,31 +25,31 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Data flow manage ID, obtained through the api for querying data flow.
+        /// Data flow management ID, obtained through the data flow query API.
         /// </summary>
         [JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
-        /// File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+        /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+        /// Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
         /// </summary>
         [JsonProperty("DataFlowName")]
         public string DataFlowName{ get; set; }
 
         /// <summary>
-        /// Key ID.
+        /// Secret ID.
         /// </summary>
         [JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
-        /// key.
+        /// Secret key.
         /// </summary>
         [JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
@@ -61,7 +61,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string UserKafkaTopic{ get; set; }
 
         /// <summary>
-        /// Service address.
+        /// Service address
         /// </summary>
         [JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
@@ -73,13 +73,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string UserName{ get; set; }
 
         /// <summary>
-        /// Kafka consuming user password.
+        /// Kafka consumer password
         /// </summary>
         [JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
-        /// Metadata incremental update switch; 1 enables, 0 disables.
+        /// Metadata incremental update switch. 1: Enable; 0: Disable.
         /// </summary>
         [JsonProperty("AutoRefresh")]
         public ulong? AutoRefresh{ get; set; }

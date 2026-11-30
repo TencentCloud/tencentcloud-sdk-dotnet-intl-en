@@ -25,13 +25,13 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Mount target details
+        /// Mount Point Details
         /// </summary>
         [JsonProperty("MountTargets")]
         public MountInfo[] MountTargets{ get; set; }
 
         /// <summary>
-        /// The number of mount targets
+        /// Number of Mount Points
         /// </summary>
         [JsonProperty("NumberOfMountTargets")]
         public long? NumberOfMountTargets{ get; set; }

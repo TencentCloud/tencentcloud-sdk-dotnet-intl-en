@@ -25,13 +25,13 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID
+        /// File System Id
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Target capacity after scale-out (unit GiB).
+        /// Target capacity for scale-out (in GiB)
         /// </summary>
         [JsonProperty("TargetCapacity")]
         public ulong? TargetCapacity{ get; set; }

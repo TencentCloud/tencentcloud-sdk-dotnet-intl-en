@@ -25,28 +25,28 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Tencent Cloud service credential name.
+        /// Name of the cloud product credential.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Specifies whether to enable rotation.
-        /// `true`: enables rotation.
-        /// `false`: disables rotation.
+        /// Indicates whether rotation is enabled.
+        /// true -- rotation is enabled;
+        /// false -- rotation is disabled.
         /// </summary>
         [JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
-        /// Rotation frequency in days. Value range: 30–365.
+        /// Rotation period in days. Valid range: 30 to 365.
         /// </summary>
         [JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
-        /// User-defined rotation start time in the format of 2006-01-02 15:04:05.
-        /// When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+        /// User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+        /// If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
         /// </summary>
         [JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }

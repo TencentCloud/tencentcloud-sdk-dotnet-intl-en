@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the enabled Secret.
+        /// Name of the enabled credential.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }

@@ -25,31 +25,31 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// AZ name
+        /// AZ name.
         /// </summary>
         [JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// AZ ID
+        /// AZ ID.
         /// </summary>
         [JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
-        /// Chinese name of an AZ
+        /// AZ Chinese name.
         /// </summary>
         [JsonProperty("ZoneCnName")]
         public string ZoneCnName{ get; set; }
 
         /// <summary>
-        /// Array of classes
+        /// Type Array
         /// </summary>
         [JsonProperty("Types")]
         public AvailableType[] Types{ get; set; }
 
         /// <summary>
-        /// Chinese and English names of an AZ
+        /// AZ name in Chinese and English.
         /// </summary>
         [JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }

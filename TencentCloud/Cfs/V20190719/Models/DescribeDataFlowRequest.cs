@@ -25,19 +25,19 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+        /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Data flow ID, returned by creating a data flow.
+        /// Data flow ID, which is returned by the data flow creation.
         /// </summary>
         [JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
-        /// Number of query return values. it is 20 by default, and the maximum value is 100.
+        /// Number of returned entries per query. Default value: 20. Maximum value: 100.
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
@@ -49,7 +49,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// File system version; version number: v1.5, v3.0, v3.1, v4.0.
+        /// File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
         /// </summary>
         [JsonProperty("CfsVersion")]
         public string CfsVersion{ get; set; }

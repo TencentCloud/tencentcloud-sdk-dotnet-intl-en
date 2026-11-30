@@ -25,14 +25,13 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-        /// ](https://www.tencentcloud.com/zh/document/product/582/34514)
+        /// File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided.
+        /// User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified.
         /// </summary>
         [JsonProperty("FsName")]
         public string FsName{ get; set; }

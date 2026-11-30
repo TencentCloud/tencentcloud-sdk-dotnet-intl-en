@@ -85,6 +85,12 @@ namespace TencentCloud.Cfs.V20190719.Models
         public bool? Encrypted{ get; set; }
 
         /// <summary>
+        /// <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p>
+        /// </summary>
+        [JsonProperty("KmsKeyId")]
+        public string KmsKeyId{ get; set; }
+
+        /// <summary>
         /// <p>File system tag</p>
         /// </summary>
         [JsonProperty("ResourceTags")]
@@ -166,6 +172,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "MountIP", this.MountIP);
             this.SetParamSimple(map, prefix + "FsName", this.FsName);
             this.SetParamSimple(map, prefix + "Encrypted", this.Encrypted);
+            this.SetParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
             this.SetParamArrayObj(map, prefix + "ResourceTags.", this.ResourceTags);
             this.SetParamSimple(map, prefix + "ClientToken", this.ClientToken);
             this.SetParamSimple(map, prefix + "CcnId", this.CcnId);

@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Migration task ID
+        /// Migration Task ID
         /// </summary>
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }

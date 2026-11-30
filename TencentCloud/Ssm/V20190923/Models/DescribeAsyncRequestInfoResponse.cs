@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// 0: processing, 1: processing succeeded, 2: processing failed
+        /// 0: Processing, 1: Succeeded, 2: Failed
         /// </summary>
         [JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }

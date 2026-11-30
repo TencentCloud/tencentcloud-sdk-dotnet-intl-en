@@ -31,28 +31,28 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// Client IP allowed for access
+        /// Accessible Client IP
         /// </summary>
         [JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// Read/write permission. ro: read-only; rw: read & write
+        /// Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
         /// </summary>
         [JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
-        /// All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-        /// no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-        /// root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-        /// no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+        /// all_squash: All access users (including root users) are mapped to anonymous users or groups.
+        /// no_all_squash: All access users (including root users) retain their original UID/GID information.
+        /// root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+        /// no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
         /// </summary>
         [JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
-        /// Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+        /// Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
         /// </summary>
         [JsonProperty("Priority")]
         public long? Priority{ get; set; }

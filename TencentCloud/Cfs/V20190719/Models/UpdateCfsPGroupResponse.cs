@@ -37,7 +37,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// Description
+        /// Description information
         /// </summary>
         [JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }

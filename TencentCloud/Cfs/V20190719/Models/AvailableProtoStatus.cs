@@ -25,13 +25,13 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+        /// Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
         /// </summary>
         [JsonProperty("SaleStatus")]
         public string SaleStatus{ get; set; }
 
         /// <summary>
-        /// Protocol type. optional values: NFS, CIFS, and TURBO.
+        /// Protocol type. Valid values: NFS, CIFS, and TURBO.
         /// </summary>
         [JsonProperty("Protocol")]
         public string Protocol{ get; set; }

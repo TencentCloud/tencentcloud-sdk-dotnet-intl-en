@@ -25,13 +25,13 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Tag key
+        /// Tag key.
         /// </summary>
         [JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// Tag value
+        /// Tag value.
         /// </summary>
         [JsonProperty("TagValue")]
         public string TagValue{ get; set; }

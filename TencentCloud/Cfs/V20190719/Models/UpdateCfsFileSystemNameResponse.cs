@@ -25,19 +25,19 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Custom file system name
+        /// User-Defined File System Name
         /// </summary>
         [JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
-        /// File system ID
+        /// File system ID.
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Custom file system name
+        /// User-Defined File System Name
         /// </summary>
         [JsonProperty("FsName")]
         public string FsName{ get; set; }

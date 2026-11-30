@@ -25,35 +25,35 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+        /// Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
         /// </summary>
         [JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
-        /// You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+        /// Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
         /// </summary>
         [JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+        /// Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
         /// </summary>
         [JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
-        /// Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+        /// Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
         /// </summary>
         [JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
-        /// User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-        /// All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-        /// no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-        /// root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-        /// no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+        /// User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+        /// all_squash: All access users (including root) are mapped to anonymous users or user groups.
+        /// no_all_squash: All access users (including root) retain their original UID/GID information.
+        /// root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+        /// no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
         /// </summary>
         [JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }

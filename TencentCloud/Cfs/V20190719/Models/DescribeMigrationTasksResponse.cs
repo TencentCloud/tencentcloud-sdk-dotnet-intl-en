@@ -31,7 +31,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// Migration task details
+        /// Migration task details.
         /// </summary>
         [JsonProperty("MigrationTasks")]
         public MigrationTaskInfo[] MigrationTasks{ get; set; }

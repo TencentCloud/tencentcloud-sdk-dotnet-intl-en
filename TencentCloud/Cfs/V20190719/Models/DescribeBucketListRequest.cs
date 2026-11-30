@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+        /// Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
         /// </summary>
         [JsonProperty("SrcService")]
         public string SrcService{ get; set; }
@@ -37,7 +37,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string SrcSecretId{ get; set; }
 
         /// <summary>
-        /// SecretKey of the data source account
+        /// SecretKey of the data source account.
         /// </summary>
         [JsonProperty("SrcSecretKey")]
         public string SrcSecretKey{ get; set; }

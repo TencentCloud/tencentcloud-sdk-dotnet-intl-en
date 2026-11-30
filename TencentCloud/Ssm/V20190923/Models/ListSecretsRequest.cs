@@ -25,63 +25,64 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Starting position of the list, starting at 0. If not specified, 0 is used by default.
+        /// <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
         /// </summary>
         [JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+        /// <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+        /// <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
         /// </summary>
         [JsonProperty("OrderType")]
         public ulong? OrderType{ get; set; }
 
         /// <summary>
-        /// Filter based on credential status.
-        /// The default value is 0, indicating to query all.
-        /// 1: query the list of credentials in `Enabled` status.
-        /// 2: query the list of credentials in `Disabled` status.
-        /// 3: query the list of credentials in `PendingDelete` status.
-        /// 4: query the list of credentials in `PendingCreate` status.
-        /// 5: query the list of credentials in `CreateFailed` status.
-        /// The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+        /// <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
         /// </summary>
         [JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
-        /// Filter according to Secret names. If left empty, this filter is not applied.
+        /// <p>Filters by credential name. An empty value indicates no filtering.</p>
         /// </summary>
         [JsonProperty("SearchSecretName")]
         public string SearchSecretName{ get; set; }
 
         /// <summary>
-        /// Tag filter.
+        /// <p>Tag filter condition.</p>
         /// </summary>
         [JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
-        /// `0` (default): user-defined secret.
-        /// `1`: Tencent Cloud services secret.
-        /// `2`: SSH key secret.
-        /// `3`: Tencent Cloud API key secret.
+        /// <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
         /// </summary>
         [JsonProperty("SecretType")]
         public ulong? SecretType{ get; set; }
 
         /// <summary>
-        /// This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-        /// If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+        /// <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
         /// </summary>
         [JsonProperty("ProductName")]
         public string ProductName{ get; set; }
+
+        /// <summary>
+        /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [JsonProperty("EncryptType")]
+        public ulong? EncryptType{ get; set; }
+
+        /// <summary>
+        /// <p>Cloud product instance ID</p>
+        /// </summary>
+        [JsonProperty("InstanceID")]
+        public string InstanceID{ get; set; }
 
 
         /// <summary>
@@ -97,6 +98,8 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamArrayObj(map, prefix + "TagFilters.", this.TagFilters);
             this.SetParamSimple(map, prefix + "SecretType", this.SecretType);
             this.SetParamSimple(map, prefix + "ProductName", this.ProductName);
+            this.SetParamSimple(map, prefix + "EncryptType", this.EncryptType);
+            this.SetParamSimple(map, prefix + "InstanceID", this.InstanceID);
         }
     }
 }

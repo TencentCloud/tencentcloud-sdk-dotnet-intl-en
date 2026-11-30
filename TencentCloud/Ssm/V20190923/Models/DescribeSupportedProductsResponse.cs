@@ -25,14 +25,18 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// List of all supported Tencent Cloud products.
-        /// The correspondence between each cloud product and secrets type is as follows:When `SecretType` is 1, the list of supported cloud products includes: Mysql, Tdsql-mysql, Tdsql_C_Mysql;When `SecretType` is 2, the supported product list is: Cvm;When `SecretType` is 3, the supported product list is: Cam (To use this function, you need to contact the cloud assistant to activate the allowlist separately);When `SecretType` is 4, the supported product list is: Redis.
+        /// List of all supported cloud products.
+        /// The mapping between each cloud product and credential type is as follows:
+        /// When SecretType is 1, the supported cloud products include: Mysql, Tdsql-mysql, and Tdsql_C_Mysql;
+        /// When SecretType is 2, the supported product list is: Cvm;
+        /// When SecretType is 3, the supported product list is: Cam (to use this feature, contact Cloud Assistant to enable the allowlist separately);
+        /// When SecretType is 4, the supported product list is: Redis.
         /// </summary>
         [JsonProperty("Products")]
         public string[] Products{ get; set; }
 
         /// <summary>
-        /// Number of supported services
+        /// Number of supported products
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

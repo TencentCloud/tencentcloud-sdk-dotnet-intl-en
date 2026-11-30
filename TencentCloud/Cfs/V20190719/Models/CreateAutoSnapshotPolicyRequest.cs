@@ -25,43 +25,43 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Snapshot repeat time point. value range: 0-23 hr.
+        /// Snapshot repeat time point, 0-23, in hours.
         /// </summary>
         [JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
-        /// Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+        /// Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
         /// </summary>
         [JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
-        /// Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+        /// Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
         /// </summary>
         [JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
-        /// Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+        /// Snapshot retention period in days. Default value: 0, which indicates permanent retention.
         /// </summary>
         [JsonProperty("AliveDays")]
         public ulong? AliveDays{ get; set; }
 
         /// <summary>
-        /// Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+        /// Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
         /// </summary>
         [JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
-        /// Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+        /// Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
         /// </summary>
         [JsonProperty("IntervalDays")]
         public ulong? IntervalDays{ get; set; }
 
         /// <summary>
-        /// Snapshot policy tag.
+        /// Snapshot policy tag
         /// </summary>
         [JsonProperty("ResourceTags")]
         public TagInfo[] ResourceTags{ get; set; }

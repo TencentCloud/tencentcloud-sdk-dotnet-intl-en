@@ -25,96 +25,100 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// <P>Snapshot creation time</p>.
+        /// <p>Snapshot creation time.</p>
         /// </summary>
         [JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot name</p>.
+        /// <p>Snapshot name.</p>
         /// </summary>
         [JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
-        /// <p>Snapshot ID.</p>.
+        /// <p>Snapshot ID.</p>
         /// </summary>
         [JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+        /// <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <P>Region name</p>.
+        /// <p>Region name.</p>
         /// </summary>
         [JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
-        /// <p>File system ID</p>.
+        /// <p>File system ID</p>
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// <p>Snapshot size</p><p>unit: MiB</p>.
+        /// <p>Snapshot size</p><p>Unit: MiB</p>
         /// </summary>
         [JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
-        /// <P>Retention duration days</p>.
+        /// <p>Retention period in days</p>
         /// </summary>
         [JsonProperty("AliveDay")]
         public ulong? AliveDay{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+        /// <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
         /// </summary>
         [JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
-        /// <p>Account ID.</p>.
+        /// <p>Account ID</p>
         /// </summary>
         [JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot deletion time</p>.
+        /// <p>Snapshot deletion time.</p>
         /// </summary>
         [JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
-        /// <P>File system name</p>.
+        /// <p>File system name</p>
         /// </summary>
         [JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot tag.</p>.
+        /// <p>Snapshot tag</p>
         /// </summary>
         [JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
-        /// <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
         /// </summary>
         [JsonProperty("SnapshotType")]
         public string SnapshotType{ get; set; }
 
         /// <summary>
-        /// <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
         /// </summary>
         [JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
+
+        /// <summary>
+        /// <p>Snapshot completion time.</p>
+        /// </summary>
+        [JsonProperty("FinishTime")]
+        public string FinishTime{ get; set; }
 
 
         /// <summary>
@@ -137,6 +141,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "SnapshotType", this.SnapshotType);
             this.SetParamSimple(map, prefix + "SnapshotTime", this.SnapshotTime);
+            this.SetParamSimple(map, prefix + "FinishTime", this.FinishTime);
         }
     }
 }

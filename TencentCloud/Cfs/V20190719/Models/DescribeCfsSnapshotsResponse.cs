@@ -37,7 +37,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public SnapshotInfo[] Snapshots{ get; set; }
 
         /// <summary>
-        /// Total size of snapshots
+        /// Snapshot list and summary
         /// </summary>
         [JsonProperty("TotalSize")]
         public ulong? TotalSize{ get; set; }

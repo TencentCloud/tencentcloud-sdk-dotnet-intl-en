@@ -25,13 +25,13 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of a Secret whose description is to be updated.
+        /// Specifies the name of the credential whose description is to be updated.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// New description information, which can be up to 2048 bytes.
+        /// New description, with a maximum length of 2048 bytes.
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }

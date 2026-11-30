@@ -25,28 +25,25 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the created credential.
+        /// <p>Name of the created secret.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
         /// </summary>
         [JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// Tag operation return message.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Return message of the tag operation.</p>
         /// </summary>
         [JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }
 
         /// <summary>
-        /// ID of the created Tencent Cloud service credential async task.
+        /// <p>ID of the asynchronous task for creating the cloud product secret.</p>
         /// </summary>
         [JsonProperty("FlowID")]
         public long? FlowID{ get; set; }

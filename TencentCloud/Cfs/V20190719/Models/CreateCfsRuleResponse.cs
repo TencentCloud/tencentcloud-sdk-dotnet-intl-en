@@ -31,7 +31,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// Permission group ID
+        /// Permission Group ID
         /// </summary>
         [JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
@@ -43,7 +43,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// Read & write permissions
+        /// Read-write permission
         /// </summary>
         [JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }

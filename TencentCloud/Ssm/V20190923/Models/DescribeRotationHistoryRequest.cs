@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Specifies the name of the credential for which to get the credential rotation records.
+        /// <p>Specifies the name of the credential whose rotation history is to be obtained.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }

@@ -25,98 +25,91 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Data flow manage ID.
+        /// <p>Data flow management ID</p>
         /// </summary>
         [JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
-        /// Data flow name.
+        /// <p>Data flow name</p>
         /// </summary>
         [JsonProperty("DataFlowName")]
         public string DataFlowName{ get; set; }
 
         /// <summary>
-        /// Source data type.
+        /// <p>Source data type</p>
         /// </summary>
         [JsonProperty("SourceStorageType")]
         public string SourceStorageType{ get; set; }
 
         /// <summary>
-        /// Source storage address.
+        /// <p>Source storage address</p>
         /// </summary>
         [JsonProperty("SourceStorageAddress")]
         public string SourceStorageAddress{ get; set; }
 
         /// <summary>
-        /// Source path.
+        /// <p>Source path</p>
         /// </summary>
         [JsonProperty("SourcePath")]
         public string SourcePath{ get; set; }
 
         /// <summary>
-        /// Directory path.
+        /// <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
         /// </summary>
         [JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
-        /// available: effective.
-        /// pending: configuring.
-        /// unavailable.
-        /// Deleting: deleting.
+        /// <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Creation time.
+        /// <p>Creation time.</p>
         /// </summary>
         [JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// File system ID
+        /// <p>File system ID</p>
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// 0: disable auto-update.
-        /// 
-        /// 1: enable auto-update.
+        /// <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
         /// </summary>
         [JsonProperty("AutoRefresh")]
         public ulong? AutoRefresh{ get; set; }
 
         /// <summary>
-        /// Topic Parameter used by KafkaConsumer during consumption
+        /// <p>Topic parameter used by KafkaConsumer for consumption</p>
         /// </summary>
         [JsonProperty("UserKafkaTopic")]
         public string UserKafkaTopic{ get; set; }
 
         /// <summary>
-        /// Service address.
+        /// <p>Service address</p>
         /// </summary>
         [JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
-        /// Kafka consuming user name.
+        /// <p>Kafka consumer username</p>
         /// </summary>
         [JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// Auto refresh status, available: in effect.
-        /// pending: configuring.
-        /// unavailable.
+        /// <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
         /// </summary>
         [JsonProperty("AutoRefreshStatus")]
         public string AutoRefreshStatus{ get; set; }
 
         /// <summary>
-        /// Automatically refresh start time.
+        /// <p>Time when automatic refresh is enabled</p>
         /// </summary>
         [JsonProperty("AutoRefreshTime")]
         public string AutoRefreshTime{ get; set; }

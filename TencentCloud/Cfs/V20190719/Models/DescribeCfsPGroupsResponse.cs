@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Permission group information list
+        /// Permission Group Information List
         /// </summary>
         [JsonProperty("PGroupList")]
         public PGroupInfo[] PGroupList{ get; set; }

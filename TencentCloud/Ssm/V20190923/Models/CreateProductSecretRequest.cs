@@ -25,88 +25,100 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+        /// <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-        /// Supported character sets include:
-        /// Digits: [0, 9].
-        /// Lowercase letters: [a, z].
-        /// Uppercase letters: [A, Z].
-        /// Special symbols: underscore.
-        /// The prefix must begin with a letter.
+        /// <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
         /// </summary>
         [JsonProperty("UserNamePrefix")]
         public string UserNamePrefix{ get; set; }
 
         /// <summary>
-        /// Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+        /// <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
         /// </summary>
         [JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
-        /// Tencent Cloud service instance ID.
+        /// <p>Cloud service instance ID.</p>
         /// </summary>
         [JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
-        /// Domain name of the account in the form of IP. You can enter `%`.
+        /// <p>Domain name of the account, in IP format. % is supported.</p>
         /// </summary>
         [JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
-        /// List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+        /// <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
         /// </summary>
         [JsonProperty("PrivilegesList")]
         public ProductPrivilegeUnit[] PrivilegesList{ get; set; }
 
         /// <summary>
-        /// Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+        /// <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// Specifies the KMS CMK that encrypts the credential.
-        /// If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-        /// You can also specify a custom KMS CMK created in the same region for encryption.
+        /// <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
         /// </summary>
         [JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
-        /// List of tags.
+        /// <p>Tag list.</p>
         /// </summary>
         [JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-        /// When `EnableRotation` is `True`, this parameter is required.
+        /// <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
         /// </summary>
         [JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
 
         /// <summary>
-        /// Specifies whether to enable rotation
-        /// True - enable
-        /// False - do not enable
-        /// If this parameter is not specified, `False` will be used by default.
+        /// <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
         /// </summary>
         [JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
-        /// Rotation frequency in days. Default value: 1 day.
+        /// <p>Rotation period in days. Default value: 1.</p>
         /// </summary>
         [JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
+
+        /// <summary>
+        /// <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+        /// </summary>
+        [JsonProperty("KmsHsmClusterId")]
+        public string KmsHsmClusterId{ get; set; }
+
+        /// <summary>
+        /// <p>Account remarks</p>
+        /// </summary>
+        [JsonProperty("AccountRemark")]
+        public string AccountRemark{ get; set; }
+
+        /// <summary>
+        /// <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+        /// </summary>
+        [JsonProperty("AccountType")]
+        public string AccountType{ get; set; }
+
+        /// <summary>
+        /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [JsonProperty("EncryptType")]
+        public ulong? EncryptType{ get; set; }
 
 
         /// <summary>
@@ -126,6 +138,10 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "RotationBeginTime", this.RotationBeginTime);
             this.SetParamSimple(map, prefix + "EnableRotation", this.EnableRotation);
             this.SetParamSimple(map, prefix + "RotationFrequency", this.RotationFrequency);
+            this.SetParamSimple(map, prefix + "KmsHsmClusterId", this.KmsHsmClusterId);
+            this.SetParamSimple(map, prefix + "AccountRemark", this.AccountRemark);
+            this.SetParamSimple(map, prefix + "AccountType", this.AccountType);
+            this.SetParamSimple(map, prefix + "EncryptType", this.EncryptType);
         }
     }
 }

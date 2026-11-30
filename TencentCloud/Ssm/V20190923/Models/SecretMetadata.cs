@@ -25,128 +25,142 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Credential name
+        /// <p>Credential name</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Credential description
+        /// <p>Description of the credential</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// KMS `KeyId` used to encrypt the credential
+        /// <p>KMS KeyId used to encrypt the credential</p>
         /// </summary>
         [JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
-        /// Creator UIN
+        /// <p>Creator UIN</p>
         /// </summary>
         [JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
-        /// Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+        /// <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
+        /// <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
         /// </summary>
         [JsonProperty("DeleteTime")]
         public ulong? DeleteTime{ get; set; }
 
         /// <summary>
-        /// Credential creation time in UNIX timestamp format
+        /// <p>Creation time of the credential, in unix timestamp</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
-        /// Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
+        /// <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
         /// </summary>
         [JsonProperty("KmsKeyType")]
         public string KmsKeyType{ get; set; }
 
         /// <summary>
-        /// 1: enable rotation; 0: disable rotation
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
         /// </summary>
         [JsonProperty("RotationStatus")]
         public long? RotationStatus{ get; set; }
 
         /// <summary>
-        /// Start time of the next rotation in UNIX timestamp format
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Start time of the next rotation, in unix timestamp</p>
         /// </summary>
         [JsonProperty("NextRotationTime")]
         public ulong? NextRotationTime{ get; set; }
 
         /// <summary>
-        /// 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
+        /// <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
         /// </summary>
         [JsonProperty("SecretType")]
         public long? SecretType{ get; set; }
 
         /// <summary>
-        /// Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
         /// </summary>
         [JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
-        /// Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
         /// </summary>
         [JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
-        /// Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
         /// </summary>
         [JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
-        /// ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
         /// </summary>
         [JsonProperty("AssociatedInstanceIDs")]
         public string[] AssociatedInstanceIDs{ get; set; }
 
         /// <summary>
-        /// UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
         /// </summary>
         [JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
-        /// Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Rotation frequency, in days, effective when rotation is enabled.</p>
         /// </summary>
         [JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
 
         /// <summary>
-        /// ID of Tencent Cloud resource corresponding with the Secret. 
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
         /// </summary>
         [JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
-        /// The rotation start time.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>User-specified start time of rotation.</p>
         /// </summary>
         [JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
+
+        /// <summary>
+        /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [JsonProperty("EncryptType")]
+        public ulong? EncryptType{ get; set; }
+
+        /// <summary>
+        /// <p>Credential key encryption switching in progress</p>
+        /// </summary>
+        [JsonProperty("EncryptSwitching")]
+        public bool? EncryptSwitching{ get; set; }
+
+        /// <summary>
+        /// <p>Creator UIN string</p>
+        /// </summary>
+        [JsonProperty("CreateUinString")]
+        public string CreateUinString{ get; set; }
+
+        /// <summary>
+        /// <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+        /// </summary>
+        [JsonProperty("TargetUinString")]
+        public string TargetUinString{ get; set; }
 
 
         /// <summary>
@@ -173,6 +187,10 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "RotationFrequency", this.RotationFrequency);
             this.SetParamSimple(map, prefix + "ResourceID", this.ResourceID);
             this.SetParamSimple(map, prefix + "RotationBeginTime", this.RotationBeginTime);
+            this.SetParamSimple(map, prefix + "EncryptType", this.EncryptType);
+            this.SetParamSimple(map, prefix + "EncryptSwitching", this.EncryptSwitching);
+            this.SetParamSimple(map, prefix + "CreateUinString", this.CreateUinString);
+            this.SetParamSimple(map, prefix + "TargetUinString", this.TargetUinString);
         }
     }
 }

@@ -25,78 +25,88 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system ID
+        /// <p>File system ID</p>
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// Mount target ID
+        /// <p>Mount target ID</p>
         /// </summary>
         [JsonProperty("MountTargetId")]
         public string MountTargetId{ get; set; }
 
         /// <summary>
-        /// Mount target IP
+        /// <p>Mount target IP</p>
         /// </summary>
         [JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
-        /// Mount root-directory
+        /// <p>Mount root directory</p>
         /// </summary>
         [JsonProperty("FSID")]
         public string FSID{ get; set; }
 
         /// <summary>
-        /// Mount point status, including creating: under creation; available: running.
-        /// Deleting: deleting.
-        /// Creation failed.
+        /// <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
         /// </summary>
         [JsonProperty("LifeCycleState")]
         public string LifeCycleState{ get; set; }
 
         /// <summary>
-        /// Network type, including VPC, CCN.
+        /// <p>Network type. Valid values: VPC and CCN.</p>
         /// </summary>
         [JsonProperty("NetworkInterface")]
         public string NetworkInterface{ get; set; }
 
         /// <summary>
-        /// VPC ID
+        /// <p>VPC ID</p>
         /// </summary>
         [JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// VPC name
+        /// <p>VPC name</p>
         /// </summary>
         [JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
-        /// Subnet ID
+        /// <p>Subnet Id</p>
         /// </summary>
         [JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// Subnet name
+        /// <p>Subnet name.</p>
         /// </summary>
         [JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
-        /// CCN instance ID used by CFS Turbo
+        /// <p>CCN ID used by CFS Turbo</p>
         /// </summary>
         [JsonProperty("CcnID")]
         public string CcnID{ get; set; }
 
         /// <summary>
-        /// CCN IP range used by CFS Turbo
+        /// <p>Subnet used by CFS Turbo in CCN</p>
         /// </summary>
         [JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
+
+        /// <summary>
+        /// <p>List of occupied user IPs</p>
+        /// </summary>
+        [JsonProperty("ServerList")]
+        public string[] ServerList{ get; set; }
+
+        /// <summary>
+        /// <p>Whether more than 200 IPs are occupied</p>
+        /// </summary>
+        [JsonProperty("ServerListTruncated")]
+        public bool? ServerListTruncated{ get; set; }
 
 
         /// <summary>
@@ -116,6 +126,8 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "SubnetName", this.SubnetName);
             this.SetParamSimple(map, prefix + "CcnID", this.CcnID);
             this.SetParamSimple(map, prefix + "CidrBlock", this.CidrBlock);
+            this.SetParamArraySimple(map, prefix + "ServerList.", this.ServerList);
+            this.SetParamSimple(map, prefix + "ServerListTruncated", this.ServerListTruncated);
         }
     }
 }

@@ -25,59 +25,108 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Permission name. Valid values:
+        /// Permission name. Currently supported options:
         /// GlobalPrivileges
         /// DatabasePrivileges
         /// TablePrivileges
         /// ColumnPrivileges
         /// 
-        /// When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+        /// When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
         /// 
-        /// When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+        /// When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
         /// 
-        /// When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters.
+        /// When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
         /// </summary>
         [JsonProperty("PrivilegeName")]
         public string PrivilegeName{ get; set; }
 
         /// <summary>
-        /// Permission list.
-        /// For the `Mysql` service, optional permission values are:
+        /// List of permissions.
+        /// For Mysql, the optional permission values are:
         /// 
-        /// 1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-        /// Note: if this parameter is not passed in, it means to clear the permission.
+        /// 1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+        /// Note: If this parameter is not passed, the permission will be cleared.
         /// 
-        /// 2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-        /// Note: if this parameter is not passed in, it means to clear the permission.
+        /// 2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+        /// Note: If this parameter is not passed, the permission will be cleared.
         /// 
-        /// 3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-        /// Note: if this parameter is not passed in, it means to clear the permission.
+        /// 3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+        /// Note: If this parameter is not passed, the permission will be cleared.
         /// 
-        /// 4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-        /// Note: if this parameter is not passed in, it means to clear the permission.
+        /// 4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+        /// Note: If this parameter is not passed, the permission will be cleared.
         /// </summary>
         [JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
         /// <summary>
-        /// This value takes effect only when `PrivilegeName` is `DatabasePrivileges`.
+        /// This value is valid only when PrivilegeName is DatabasePrivileges.
         /// </summary>
         [JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
-        /// This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance.
+        /// This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
         /// </summary>
         [JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
-        /// This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-        /// Database: explicitly indicate the database instance.
-        /// TableName: explicitly indicate the table
+        /// This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+        /// Database - explicitly specifies the database instance.
+        /// TableName - explicitly specifies the table.
         /// </summary>
         [JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("SchemaName")]
+        public string SchemaName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("SequenceName")]
+        public string SequenceName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("ProcedureName")]
+        public string ProcedureName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("TypeName")]
+        public string TypeName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("FunctionName")]
+        public string FunctionName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("ViewName")]
+        public string ViewName{ get; set; }
+
+        /// <summary>
+        /// This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+        /// Currently required only for PostgreSQL.
+        /// </summary>
+        [JsonProperty("MatviewName")]
+        public string MatviewName{ get; set; }
 
 
         /// <summary>
@@ -90,6 +139,13 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "Database", this.Database);
             this.SetParamSimple(map, prefix + "TableName", this.TableName);
             this.SetParamSimple(map, prefix + "ColumnName", this.ColumnName);
+            this.SetParamSimple(map, prefix + "SchemaName", this.SchemaName);
+            this.SetParamSimple(map, prefix + "SequenceName", this.SequenceName);
+            this.SetParamSimple(map, prefix + "ProcedureName", this.ProcedureName);
+            this.SetParamSimple(map, prefix + "TypeName", this.TypeName);
+            this.SetParamSimple(map, prefix + "FunctionName", this.FunctionName);
+            this.SetParamSimple(map, prefix + "ViewName", this.ViewName);
+            this.SetParamSimple(map, prefix + "MatviewName", this.MatviewName);
         }
     }
 }

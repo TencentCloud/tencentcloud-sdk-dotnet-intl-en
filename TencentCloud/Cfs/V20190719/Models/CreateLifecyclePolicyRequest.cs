@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+        /// Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
         /// </summary>
         [JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }

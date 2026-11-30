@@ -32,7 +32,6 @@ namespace TencentCloud.Cfs.V20190719.Models
 
         /// <summary>
         /// Bucket region
-        /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }

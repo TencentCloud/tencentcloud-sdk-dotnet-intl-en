@@ -25,31 +25,31 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Region name, such as "ap-beijing"
+        /// Zone name, for example, ap-beijing
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// Region name, such as "bj"
+        /// Zone name, for example, bj
         /// </summary>
         [JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
-        /// Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+        /// Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
         /// </summary>
         [JsonProperty("RegionStatus")]
         public string RegionStatus{ get; set; }
 
         /// <summary>
-        /// Array of AZs
+        /// Availability Zone Array
         /// </summary>
         [JsonProperty("Zones")]
         public AvailableZone[] Zones{ get; set; }
 
         /// <summary>
-        /// Region name, such as "Guangzhou"
+        /// Zone name (Chinese), for example, Guangzhou
         /// </summary>
         [JsonProperty("RegionCnName")]
         public string RegionCnName{ get; set; }

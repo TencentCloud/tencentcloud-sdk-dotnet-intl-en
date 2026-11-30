@@ -25,115 +25,136 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the Secret.
+        /// <p>Credential name.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Description of the Secret.
+        /// <p>Credential description.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// ID of the KMS CMK used for encryption.
+        /// <p>KMS CMK ID used for encryption.</p>
         /// </summary>
         [JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
-        /// Creator UIN.
+        /// <p>Creator UIN.</p>
         /// </summary>
         [JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
-        /// Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+        /// <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Deletion time, formatted as a Unix timestamp. For a Secret that is not in `PendingDelete` status, this value is 0.
+        /// <p>Deletion date, Unix timestamp. The value is 0 for credentials not in the pending deletion status.</p>
         /// </summary>
         [JsonProperty("DeleteTime")]
         public ulong? DeleteTime{ get; set; }
 
         /// <summary>
-        /// Creation time.
+        /// <p>Creation date.</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
-        /// 0: custom secret; 1: database credential; 2: SSH key secret; 3: cloud API key (AKSK) secret (To use this function, you need to contact the cloud assistant to activate the allowlist separately); 4: Redis secret.Note: This field may return `null`, indicating no valid value can be obtained.
+        /// <p>0 -- user-defined credential type; 1 -- database credential type; 2 -- SSH key pair credential type; 3 -- cloud API key (AKSK) credential type (to use this feature, contact cloud assistant to enable the allowlist separately); 4 -- Redis credential type.</p>
         /// </summary>
         [JsonProperty("SecretType")]
         public long? SecretType{ get; set; }
 
         /// <summary>
-        /// Tencent Cloud service name.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Cloud product name.</p>
         /// </summary>
         [JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
-        /// Tencent Cloud service instance ID.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Cloud product instance ID.</p>
         /// </summary>
         [JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
-        /// Whether to enable rotation. `True`: enable rotation; `False`: disable rotation.
-        /// Note: this field may return `null`, indicating that no valid values can be obtained.
+        /// <p>Whether to enable rotation: True -- enable rotation; False -- disable rotation.</p>
         /// </summary>
         [JsonProperty("RotationStatus")]
         public bool? RotationStatus{ get; set; }
 
         /// <summary>
-        /// Rotation frequency in days by default.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>Rotation period, in days by default.</p>
         /// </summary>
         [JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
 
         /// <summary>
-        /// Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>This field is valid when the credential type is SSH key pair credential, and it indicates the name of the SSH key pair credential.</p>
         /// </summary>
         [JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
-        /// Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>This field is valid when the credential type is SSH key pair credential, and it indicates the project ID to which the SSH key pair belongs.</p>
         /// </summary>
         [JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
-        /// ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>This field is valid when the credential type is SSH key pair credential, and it indicates the ID of the CVM instance associated with the SSH key pair.</p>
         /// </summary>
         [JsonProperty("AssociatedInstanceIDs")]
         public string[] AssociatedInstanceIDs{ get; set; }
 
         /// <summary>
-        /// UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// <p>This field is valid when the credential type is cloud API key pair credential, and it indicates the UIN of the user to which the cloud API key pair belongs.</p>
         /// </summary>
         [JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
-        /// Additional configuration of the Secret
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Additional credential configuration</p>
         /// </summary>
         [JsonProperty("AdditionalConfig")]
         public string AdditionalConfig{ get; set; }
+
+        /// <summary>
+        /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [JsonProperty("EncryptType")]
+        public ulong? EncryptType{ get; set; }
+
+        /// <summary>
+        /// <p>Credential update status</p>
+        /// </summary>
+        [JsonProperty("EncryptSwitching")]
+        public bool? EncryptSwitching{ get; set; }
+
+        /// <summary>
+        /// <p>Creator uin string</p>
+        /// </summary>
+        [JsonProperty("CreateUinString")]
+        public string CreateUinString{ get; set; }
+
+        /// <summary>
+        /// <p>UIN string of the user</p>
+        /// </summary>
+        [JsonProperty("TargetUinString")]
+        public string TargetUinString{ get; set; }
+
+        /// <summary>
+        /// <p>Account information of the corresponding cloud product</p>
+        /// </summary>
+        [JsonProperty("AccountInfoList")]
+        public SecretAccountInfo[] AccountInfoList{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
@@ -164,6 +185,11 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamArraySimple(map, prefix + "AssociatedInstanceIDs.", this.AssociatedInstanceIDs);
             this.SetParamSimple(map, prefix + "TargetUin", this.TargetUin);
             this.SetParamSimple(map, prefix + "AdditionalConfig", this.AdditionalConfig);
+            this.SetParamSimple(map, prefix + "EncryptType", this.EncryptType);
+            this.SetParamSimple(map, prefix + "EncryptSwitching", this.EncryptSwitching);
+            this.SetParamSimple(map, prefix + "CreateUinString", this.CreateUinString);
+            this.SetParamSimple(map, prefix + "TargetUinString", this.TargetUinString);
+            this.SetParamArrayObj(map, prefix + "AccountInfoList.", this.AccountInfoList);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

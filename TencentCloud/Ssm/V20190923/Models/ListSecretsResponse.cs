@@ -25,13 +25,13 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Number of filtered Secrets according to `State` and `SearchSecretName`.
+        /// <p>Total number of credentials filtered by State and SearchSecretName.</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// List of Secret information.
+        /// <p>Returns the list of credential information.</p>
         /// </summary>
         [JsonProperty("SecretMetadatas")]
         public SecretMetadata[] SecretMetadatas{ get; set; }

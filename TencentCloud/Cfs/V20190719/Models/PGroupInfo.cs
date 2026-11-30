@@ -37,19 +37,19 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// Description
+        /// Description information
         /// </summary>
         [JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }
 
         /// <summary>
-        /// Creation time
+        /// Creation time.
         /// </summary>
         [JsonProperty("CDate")]
         public string CDate{ get; set; }
 
         /// <summary>
-        /// The number of bound file system
+        /// Number of Associated File Systems
         /// </summary>
         [JsonProperty("BindCfsNum")]
         public long? BindCfsNum{ get; set; }

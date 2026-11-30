@@ -25,34 +25,31 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// <P>The time when the lifecycle management policy was created</p>.
+        /// <p>Time when the lifecycle management policy was created.</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Lifecycle management policy ID.</p>.
+        /// <p>Lifecycle management policy ID.</p>
         /// </summary>
         [JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
         /// <summary>
-        /// <P>Lifecycle management policy name</p>.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Lifecycle management policy name.</p>
         /// </summary>
         [JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }
 
         /// <summary>
-        /// <P>List of management rules associated with the lifecycle management policy.</p>.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>List of management rules associated with the lifecycle management policy.</p>
         /// </summary>
         [JsonProperty("LifecycleRules")]
         public LifecycleRule[] LifecycleRules{ get; set; }
 
         /// <summary>
-        /// <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
         /// </summary>
         [JsonProperty("Paths")]
         public PathInfo[] Paths{ get; set; }

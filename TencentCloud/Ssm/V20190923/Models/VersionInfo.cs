@@ -25,16 +25,22 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Version ID.
+        /// <p>Version number</p>
         /// </summary>
         [JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
-        /// Creation time, formatted as a Unix timestamp.
+        /// <p>Creation time, unix timestamp.</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
+
+        /// <summary>
+        /// <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+        /// </summary>
+        [JsonProperty("VersionStages")]
+        public string[] VersionStages{ get; set; }
 
 
         /// <summary>
@@ -44,6 +50,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         {
             this.SetParamSimple(map, prefix + "VersionId", this.VersionId);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
+            this.SetParamArraySimple(map, prefix + "VersionStages.", this.VersionStages);
         }
     }
 }

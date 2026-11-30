@@ -31,7 +31,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public FileSystemClient[] ClientList{ get; set; }
 
         /// <summary>
-        /// Total number of file systems.
+        /// Total number of file systems
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

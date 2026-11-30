@@ -25,39 +25,39 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// ID of the SSH key.
+        /// SSH key pair ID.
         /// </summary>
         [JsonProperty("SSHKeyID")]
         public string SSHKeyID{ get; set; }
 
         /// <summary>
-        /// Plaintext value of the Base64-encoded public key.
+        /// Public key in plaintext, encoded in base64.
         /// </summary>
         [JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// Plaintext value of the Base64-encoded private key.
+        /// Private key in plaintext, encoded in base64.
         /// </summary>
         [JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
-        /// ID of the project to which the SSH key belongs.
+        /// ID of the project to which the key pair belongs.
         /// </summary>
         [JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
-        /// Description of the SSH key.
-        /// The description can be modified in the CVM console.
+        /// Description of the SSH key pair.
+        /// Users can modify the description of the key pair in the CVM console.
         /// </summary>
         [JsonProperty("SSHKeyDescription")]
         public string SSHKeyDescription{ get; set; }
 
         /// <summary>
-        /// Name of the SSH key.
-        /// The name can be modified in the CVM console.
+        /// Name of the SSH key pair.
+        /// Users can modify the name of the key pair in the CVM console.
         /// </summary>
         [JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }

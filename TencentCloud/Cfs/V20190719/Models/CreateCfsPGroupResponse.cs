@@ -25,31 +25,31 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Permission group ID
+        /// Permission Group ID
         /// </summary>
         [JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
-        /// Permission group name
+        /// Permission Group Name
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// Permission group description
+        /// Permission Group Description Information
         /// </summary>
         [JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }
 
         /// <summary>
-        /// The number of file systems bound to this permission group
+        /// Number of File Systems Bound to this Permission Group
         /// </summary>
         [JsonProperty("BindCfsNum")]
         public long? BindCfsNum{ get; set; }
 
         /// <summary>
-        /// Permission group creation time
+        /// Permission Group Creation Time
         /// </summary>
         [JsonProperty("CDate")]
         public string CDate{ get; set; }

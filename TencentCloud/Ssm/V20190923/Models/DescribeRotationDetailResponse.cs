@@ -25,28 +25,25 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Whether to enable rotation. `true`: enabled; `false`: disabled.
+        /// Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
         /// </summary>
         [JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
-        /// Rotation frequency in days. Default value: 1 day.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// Rotation frequency, in days. Default value: 1 day.
         /// </summary>
         [JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
-        /// Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
         /// </summary>
         [JsonProperty("LatestRotateTime")]
         public string LatestRotateTime{ get; set; }
 
         /// <summary>
-        /// Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-        /// Note: this field may return null, indicating that no valid values can be obtained.
+        /// Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
         /// </summary>
         [JsonProperty("NextRotateBeginTime")]
         public string NextRotateBeginTime{ get; set; }

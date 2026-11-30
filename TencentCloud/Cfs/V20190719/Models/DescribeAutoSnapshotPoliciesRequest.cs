@@ -31,31 +31,31 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
-        /// Page offset
+        /// Page number.
         /// </summary>
         [JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// Page length
+        /// Page length.
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// Filters
+        /// Filter criteria.
         /// </summary>
         [JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
-        /// Ascending or descending order
+        /// Ascending or descending order.
         /// </summary>
         [JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// Sorting field
+        /// Sorting field. Valid values:
         /// </summary>
         [JsonProperty("OrderField")]
         public string OrderField{ get; set; }

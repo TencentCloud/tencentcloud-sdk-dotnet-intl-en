@@ -25,160 +25,166 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Migration task name
+        /// <p>Migration task name.</p>
         /// </summary>
         [JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
-        /// Migration task ID
+        /// <p>Migration task ID.</p>
         /// </summary>
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+        /// <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
         /// </summary>
         [JsonProperty("MigrationType")]
         public ulong? MigrationType{ get; set; }
 
         /// <summary>
-        /// Migration mode. Default value: `0` (full migration).
+        /// <p>Migration mode. Default value: 0. 0: Full migration.</p>
         /// </summary>
         [JsonProperty("MigrationMode")]
         public ulong? MigrationMode{ get; set; }
 
         /// <summary>
-        /// Data source bucket name.
+        /// <p>Data source bucket name.</p>
         /// </summary>
         [JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
-        /// Source bucket region.
+        /// <p>Region of the data source bucket.</p>
         /// </summary>
         [JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
-        /// Data source bucket address.
+        /// <p>Data source bucket address.</p>
         /// </summary>
         [JsonProperty("BucketAddress")]
         public string BucketAddress{ get; set; }
 
         /// <summary>
-        /// Checklist address.
+        /// <p>Inventory address.</p>
         /// </summary>
         [JsonProperty("ListAddress")]
         public string ListAddress{ get; set; }
 
         /// <summary>
-        /// File system instance name.
+        /// <p>File system instance name</p>
         /// </summary>
         [JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
-        /// File system instance ID
+        /// <p>File system instance Id</p>
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// File system path
+        /// <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
         /// </summary>
         [JsonProperty("FsPath")]
         public string FsPath{ get; set; }
 
         /// <summary>
-        /// Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+        /// <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
         /// </summary>
         [JsonProperty("CoverType")]
         public ulong? CoverType{ get; set; }
 
         /// <summary>
-        /// Creation time
+        /// <p>Creation time.</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
-        /// Completion/Termination time.
+        /// <p>Completion/termination time.</p>
         /// </summary>
         [JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+        /// <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
         /// </summary>
         [JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// Number of files.
+        /// <p>Number of files</p>
         /// </summary>
         [JsonProperty("FileTotalCount")]
         public ulong? FileTotalCount{ get; set; }
 
         /// <summary>
-        /// Number of migrated files.
+        /// <p>Number of migrated files</p>
         /// </summary>
         [JsonProperty("FileMigratedCount")]
         public ulong? FileMigratedCount{ get; set; }
 
         /// <summary>
-        /// Number of failed files in migration.
+        /// <p>Number of files that failed to migrate</p>
         /// </summary>
         [JsonProperty("FileFailedCount")]
         public ulong? FileFailedCount{ get; set; }
 
         /// <summary>
-        /// File capacity, in Byte.
+        /// <p>File size, in bytes</p>
         /// </summary>
         [JsonProperty("FileTotalSize")]
         public long? FileTotalSize{ get; set; }
 
         /// <summary>
-        /// Migrated file capacity in Byte.
+        /// <p>Capacity of migrated files, in bytes</p>
         /// </summary>
         [JsonProperty("FileMigratedSize")]
         public long? FileMigratedSize{ get; set; }
 
         /// <summary>
-        /// Capacity of failed migration files, in Byte.
+        /// <p>Capacity of files that failed to migrate, in bytes</p>
         /// </summary>
         [JsonProperty("FileFailedSize")]
         public long? FileFailedSize{ get; set; }
 
         /// <summary>
-        /// Total inventory.
+        /// <p>Full inventory.</p>
         /// </summary>
         [JsonProperty("FileTotalList")]
         public string FileTotalList{ get; set; }
 
         /// <summary>
-        /// File list completed.
+        /// <p>List of completed files.</p>
         /// </summary>
         [JsonProperty("FileCompletedList")]
         public string FileCompletedList{ get; set; }
 
         /// <summary>
-        /// Failed file list.
+        /// <p>List of failed files.</p>
         /// </summary>
         [JsonProperty("FileFailedList")]
         public string FileFailedList{ get; set; }
 
         /// <summary>
-        /// Source bucket path.
+        /// <p>Source bucket path</p>
         /// </summary>
         [JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
         /// <summary>
-        /// Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+        /// <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
         /// </summary>
         [JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
+
+        /// <summary>
+        /// <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+        /// </summary>
+        [JsonProperty("SrcService")]
+        public string SrcService{ get; set; }
 
 
         /// <summary>
@@ -212,6 +218,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "FileFailedList", this.FileFailedList);
             this.SetParamSimple(map, prefix + "BucketPath", this.BucketPath);
             this.SetParamSimple(map, prefix + "Direction", this.Direction);
+            this.SetParamSimple(map, prefix + "SrcService", this.SrcService);
         }
     }
 }

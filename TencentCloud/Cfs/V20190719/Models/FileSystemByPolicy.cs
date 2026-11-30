@@ -25,19 +25,19 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// File system name
+        /// File System Name
         /// </summary>
         [JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
-        /// File system ID
+        /// File system ID.
         /// </summary>
         [JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// File system size, in Byte.
+        /// File system size, in bytes.
         /// </summary>
         [JsonProperty("SizeByte")]
         public ulong? SizeByte{ get; set; }
@@ -49,19 +49,19 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string StorageType{ get; set; }
 
         /// <summary>
-        /// Total snapshot size in GiB.
+        /// Total snapshot size, in GiB.
         /// </summary>
         [JsonProperty("TotalSnapshotSize")]
         public ulong? TotalSnapshotSize{ get; set; }
 
         /// <summary>
-        /// File system creation time
+        /// File System Creation Time
         /// </summary>
         [JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// Region ID of the file system
+        /// ID of the Zone Where the File System Resides
         /// </summary>
         [JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }

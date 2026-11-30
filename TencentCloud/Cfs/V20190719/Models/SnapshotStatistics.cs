@@ -25,19 +25,19 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// Region
+        /// Region.
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// Total number of snapshots
+        /// Total Number of Snapshots
         /// </summary>
         [JsonProperty("SnapshotNumber")]
         public ulong? SnapshotNumber{ get; set; }
 
         /// <summary>
-        /// Total snapshot capacity in MiB.
+        /// Total snapshot capacity, in MiB.
         /// </summary>
         [JsonProperty("SnapshotSize")]
         public ulong? SnapshotSize{ get; set; }

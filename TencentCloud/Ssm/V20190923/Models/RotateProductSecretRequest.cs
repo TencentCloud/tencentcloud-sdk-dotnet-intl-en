@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the credential to be rotated.
+        /// Name of the credential to rotate.
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }

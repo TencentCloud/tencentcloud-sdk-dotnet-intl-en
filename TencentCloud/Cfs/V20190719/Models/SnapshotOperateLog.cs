@@ -26,22 +26,22 @@ namespace TencentCloud.Cfs.V20190719.Models
         
         /// <summary>
         /// Operation type
-        /// CreateCfsSnapshot: create a snapshot.
-        /// DeleteCfsSnapshot: delete snapshot.
-        /// CreateCfsFileSystem: create a file system.
-        /// UpdateCfsSnapshotAttribute: update snapshot.
+        /// CreateCfsSnapshot: Creates a snapshot
+        /// DeleteCfsSnapshot: Deletes a snapshot
+        /// CreateCfsFileSystem: Creates a file system
+        /// UpdateCfsSnapshotAttribute: Updates a snapshot
         /// </summary>
         [JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
-        /// Operation time
+        /// Operation time.
         /// </summary>
         [JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
-        /// Operation name.
+        /// Operation name
         /// CreateCfsSnapshot
         /// DeleteCfsSnapshot
         /// CreateCfsFileSystem
@@ -57,7 +57,7 @@ namespace TencentCloud.Cfs.V20190719.Models
         public string Operator{ get; set; }
 
         /// <summary>
-        /// 1- task in progress; 2- task success; 3- task failure.
+        /// 1-In progress; 2-Succeeded; 3-Failed.
         /// </summary>
         [JsonProperty("Result")]
         public ulong? Result{ get; set; }

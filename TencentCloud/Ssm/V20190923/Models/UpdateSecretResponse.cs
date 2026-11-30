@@ -25,13 +25,13 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// Name of the Secret.
+        /// <p>Credential name.</p>
         /// </summary>
         [JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// Version ID of the Secret.
+        /// <p>Credential version number.</p>
         /// </summary>
         [JsonProperty("VersionId")]
         public string VersionId{ get; set; }
