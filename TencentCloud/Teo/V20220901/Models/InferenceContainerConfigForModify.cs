@@ -25,28 +25,34 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
+        /// <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
         /// </summary>
         [JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
-        /// <p>TCR image repository info. Required when ImageType is TCR.</p>
+        /// <p>TCR image repository information. Required when ImageType is TCR.</p>
         /// </summary>
         [JsonProperty("TcrRepositoryConfig")]
         public InferenceTCRRepositoryConfig TcrRepositoryConfig{ get; set; }
 
         /// <summary>
-        /// <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
+        /// <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
         /// </summary>
         [JsonProperty("StartupCommand")]
         public string StartupCommand{ get; set; }
 
         /// <summary>
-        /// <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+        /// <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
         /// </summary>
         [JsonProperty("EnvironmentVariables")]
         public InferenceEnvironmentVariable[] EnvironmentVariables{ get; set; }
+
+        /// <summary>
+        /// <p>Container health check configuration.</p>
+        /// </summary>
+        [JsonProperty("HealthCheckConfig")]
+        public InferenceHealthCheckConfig HealthCheckConfig{ get; set; }
 
 
         /// <summary>
@@ -58,6 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamObj(map, prefix + "TcrRepositoryConfig.", this.TcrRepositoryConfig);
             this.SetParamSimple(map, prefix + "StartupCommand", this.StartupCommand);
             this.SetParamArrayObj(map, prefix + "EnvironmentVariables.", this.EnvironmentVariables);
+            this.SetParamObj(map, prefix + "HealthCheckConfig.", this.HealthCheckConfig);
         }
     }
 }

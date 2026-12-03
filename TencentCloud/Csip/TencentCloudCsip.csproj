@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1427</VersionPrefix>
+    <VersionPrefix>3.0.1441</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -753,6 +753,8 @@
     <Compile Include="V20221121\Models\DescribeCWPMachineDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineOsListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineOsListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePortsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePortsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachinesRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachinesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPOrderListRequest.cs" />
@@ -1650,10 +1652,12 @@
     <Compile Include="V20221121\Models\LoginWhitePlace.cs" />
     <Compile Include="V20221121\Models\LoginWhitePlaceInput.cs" />
     <Compile Include="V20221121\Models\Machine.cs" />
+    <Compile Include="V20221121\Models\MachineBaseInfo.cs" />
     <Compile Include="V20221121\Models\MachineClearHistory.cs" />
     <Compile Include="V20221121\Models\MachineDetail.cs" />
     <Compile Include="V20221121\Models\MachineExtraInfo.cs" />
     <Compile Include="V20221121\Models\MachineLoginType.cs" />
+    <Compile Include="V20221121\Models\MachinePort.cs" />
     <Compile Include="V20221121\Models\MachineTag.cs" />
     <Compile Include="V20221121\Models\MiniTagItem.cs" />
     <Compile Include="V20221121\Models\ModifyAILinkSettingRequest.cs" />

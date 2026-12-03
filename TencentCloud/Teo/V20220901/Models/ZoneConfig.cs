@@ -25,142 +25,148 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// Intelligent acceleration configuration.
+        /// <p>Intelligent acceleration configuration.</p>
         /// </summary>
         [JsonProperty("SmartRouting")]
         public SmartRoutingParameters SmartRouting{ get; set; }
 
         /// <summary>
-        /// Cache expiration time configuration.
+        /// <p>Cache expiration time configuration.</p>
         /// </summary>
         [JsonProperty("Cache")]
         public CacheConfigParameters Cache{ get; set; }
 
         /// <summary>
-        /// Browser cache configuration.
+        /// <p>Browser cache configuration.</p>
         /// </summary>
         [JsonProperty("MaxAge")]
         public MaxAgeParameters MaxAge{ get; set; }
 
         /// <summary>
-        /// Node cache key configuration.
+        /// <p>Node cache key configuration.</p>
         /// </summary>
         [JsonProperty("CacheKey")]
         public CacheKeyConfigParameters CacheKey{ get; set; }
 
         /// <summary>
-        /// Cache pre-refresh configuration.
+        /// <p>Cache prefresh configuration.</p>
         /// </summary>
         [JsonProperty("CachePrefresh")]
         public CachePrefreshParameters CachePrefresh{ get; set; }
 
         /// <summary>
-        /// Offline cache configuration.
+        /// <p>Offline cache configuration.</p>
         /// </summary>
         [JsonProperty("OfflineCache")]
         public OfflineCacheParameters OfflineCache{ get; set; }
 
         /// <summary>
-        /// Intelligent compression configuration.
+        /// <p>Intelligent compression configuration.</p>
         /// </summary>
         [JsonProperty("Compression")]
         public CompressionParameters Compression{ get; set; }
 
         /// <summary>
-        /// Forced HTTPS redirect configuration for access protocols.
+        /// <p>Forced HTTPS redirect configuration for access protocols.</p>
         /// </summary>
         [JsonProperty("ForceRedirectHTTPS")]
         public ForceRedirectHTTPSParameters ForceRedirectHTTPS{ get; set; }
 
         /// <summary>
-        /// HSTS configuration.
+        /// <p>HSTS-related configuration.</p>
         /// </summary>
         [JsonProperty("HSTS")]
         public HSTSParameters HSTS{ get; set; }
 
         /// <summary>
-        /// TLS configuration.
+        /// <p>TLS-related configuration.</p>
         /// </summary>
         [JsonProperty("TLSConfig")]
         public TLSConfigParameters TLSConfig{ get; set; }
 
         /// <summary>
-        /// OCSP stapling configuration.
+        /// <p>OCSP stapling configuration.</p>
         /// </summary>
         [JsonProperty("OCSPStapling")]
         public OCSPStaplingParameters OCSPStapling{ get; set; }
 
         /// <summary>
-        /// HTTP/2 configuration.
+        /// <p>HTTP/2-related configuration.</p>
         /// </summary>
         [JsonProperty("HTTP2")]
         public HTTP2Parameters HTTP2{ get; set; }
 
         /// <summary>
-        /// QUIC access configuration.
+        /// <p>QUIC access configuration.</p>
         /// </summary>
         [JsonProperty("QUIC")]
         public QUICParameters QUIC{ get; set; }
 
         /// <summary>
-        /// HTTP/2 origin-pull configuration.
+        /// <p>HTTP/2 origin-pull configuration.</p>
         /// </summary>
         [JsonProperty("UpstreamHTTP2")]
         public UpstreamHTTP2Parameters UpstreamHTTP2{ get; set; }
 
         /// <summary>
-        /// IPv6 access configuration.
+        /// <p>IPv6 access configuration.</p>
         /// </summary>
         [JsonProperty("IPv6")]
         public IPv6Parameters IPv6{ get; set; }
 
         /// <summary>
-        /// WebSocket configuration.
+        /// <p>WebSocket configuration.</p>
         /// </summary>
         [JsonProperty("WebSocket")]
         public WebSocketParameters WebSocket{ get; set; }
 
         /// <summary>
-        /// Configuration for POST request transmission.
+        /// <p>POST request transmission configuration.</p>
         /// </summary>
         [JsonProperty("PostMaxSize")]
         public PostMaxSizeParameters PostMaxSize{ get; set; }
 
         /// <summary>
-        /// Client IP origin-pull request header configuration.
+        /// <p>Client IP origin-pull request header configuration.</p>
         /// </summary>
         [JsonProperty("ClientIPHeader")]
         public ClientIPHeaderParameters ClientIPHeader{ get; set; }
 
         /// <summary>
-        /// Configuration of whether to carry the regional information of the client IP during origin-pull.
+        /// <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
         /// </summary>
         [JsonProperty("ClientIPCountry")]
         public ClientIPCountryParameters ClientIPCountry{ get; set; }
 
         /// <summary>
-        /// The gRPC protocol supports configuration.
+        /// <p>gRPC protocol support configuration.</p>
         /// </summary>
         [JsonProperty("Grpc")]
         public GrpcParameters Grpc{ get; set; }
 
         /// <summary>
-        /// Network error log configuration.
+        /// <p>Network error logging configuration.</p>
         /// </summary>
         [JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLoggingParameters NetworkErrorLogging{ get; set; }
 
         /// <summary>
-        /// Acceleration optimization configuration in the Chinese mainland.
+        /// <p>Acceleration optimization configuration for the Chinese mainland.</p>
         /// </summary>
         [JsonProperty("AccelerateMainland")]
         public AccelerateMainlandParameters AccelerateMainland{ get; set; }
 
         /// <summary>
-        /// Standard Debug configuration.
+        /// <p>Standard Debug configuration.</p>
         /// </summary>
         [JsonProperty("StandardDebug")]
         public StandardDebugParameters StandardDebug{ get; set; }
+
+        /// <summary>
+        /// <p>URL normalization configuration.</p>
+        /// </summary>
+        [JsonProperty("URLNormalization")]
+        public URLNormalizationParameters URLNormalization{ get; set; }
 
 
         /// <summary>
@@ -191,6 +197,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamObj(map, prefix + "NetworkErrorLogging.", this.NetworkErrorLogging);
             this.SetParamObj(map, prefix + "AccelerateMainland.", this.AccelerateMainland);
             this.SetParamObj(map, prefix + "StandardDebug.", this.StandardDebug);
+            this.SetParamObj(map, prefix + "URLNormalization.", this.URLNormalization);
         }
     }
 }

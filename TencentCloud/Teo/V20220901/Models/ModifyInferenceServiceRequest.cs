@@ -25,7 +25,7 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>Zone ID.</p>
+        /// <p>Site ID.</p>
         /// </summary>
         [JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
@@ -37,37 +37,37 @@ namespace TencentCloud.Teo.V20220901.Models
         public string ServiceId{ get; set; }
 
         /// <summary>
-        /// <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+        /// <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
         /// </summary>
         [JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
-        /// <p>Request path list for the inference service. Supports up to 20 paths.</p>
+        /// <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
         /// </summary>
         [JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
-        /// <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+        /// <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
         /// </summary>
         [JsonProperty("Containers")]
         public InferenceContainerConfigForModify[] Containers{ get; set; }
 
         /// <summary>
-        /// <p>Resource configuration of the inference service.</p>
+        /// <p>Resource configuration for the inference service.</p>
         /// </summary>
         [JsonProperty("ResourceConfig")]
         public InferenceResourceConfigForModify ResourceConfig{ get; set; }
 
         /// <summary>
-        /// <p>Inference service affinity configuration</p>
+        /// <p>Affinity configuration for the inference service</p>
         /// </summary>
         [JsonProperty("AffinityConfig")]
         public InferenceAffinityConfig AffinityConfig{ get; set; }
 
         /// <summary>
-        /// <p>Description. Length limit: no more than 60 characters.</p>
+        /// <p>Description. The maximum length is 60 characters.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }

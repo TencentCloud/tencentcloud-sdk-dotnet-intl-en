@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9E1BD561-ED16-31A5-98EE-F902EDDA0693}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1384</VersionPrefix>
+    <VersionPrefix>3.0.1441</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -70,6 +70,7 @@
     <Compile Include="V20220928\Models\CreateAndSendClientInvitationMailRequest.cs" />
     <Compile Include="V20220928\Models\CreateAndSendClientInvitationMailResponse.cs" />
     <Compile Include="V20220928\Models\CustomerBillDetailData.cs" />
+    <Compile Include="V20220928\Models\CustomerOrderData.cs" />
     <Compile Include="V20220928\Models\DescribeBillDetailRequest.cs" />
     <Compile Include="V20220928\Models\DescribeBillDetailResponse.cs" />
     <Compile Include="V20220928\Models\DescribeBillDownloadUrlRequest.cs" />
@@ -93,6 +94,8 @@
     <Compile Include="V20220928\Models\DescribeCustomerInfoData.cs" />
     <Compile Include="V20220928\Models\DescribeCustomerInfoRequest.cs" />
     <Compile Include="V20220928\Models\DescribeCustomerInfoResponse.cs" />
+    <Compile Include="V20220928\Models\DescribeCustomerOrderRequest.cs" />
+    <Compile Include="V20220928\Models\DescribeCustomerOrderResponse.cs" />
     <Compile Include="V20220928\Models\DescribeCustomerOwnCostExplorerFilterRequest.cs" />
     <Compile Include="V20220928\Models\DescribeCustomerOwnCostExplorerFilterResponse.cs" />
     <Compile Include="V20220928\Models\DescribeCustomerOwnCostExplorerSummaryRequest.cs" />
@@ -124,6 +127,7 @@
     <Compile Include="V20220928\Models\PayModeSummaryOverviewItem.cs" />
     <Compile Include="V20220928\Models\PeriodItemDetail.cs" />
     <Compile Include="V20220928\Models\PolicyProductList.cs" />
+    <Compile Include="V20220928\Models\ProductInfo.cs" />
     <Compile Include="V20220928\Models\QueryAccountVerificationStatusRequest.cs" />
     <Compile Include="V20220928\Models\QueryAccountVerificationStatusResponse.cs" />
     <Compile Include="V20220928\Models\QueryCreditAllocationHistoryData.cs" />

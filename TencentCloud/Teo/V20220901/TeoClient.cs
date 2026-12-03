@@ -28,7 +28,7 @@ namespace TencentCloud.Teo.V20220901
 
        private const string endpoint = "teo.intl.tencentcloudapi.com";
        private const string version = "2022-09-01";
-       private const string sdkVersion = "SDK_NET_3.0.1440";
+       private const string sdkVersion = "SDK_NET_3.0.1441";
 
         /// <summary>
         /// Client constructor.
@@ -4648,7 +4648,7 @@ namespace TencentCloud.Teo.V20220901
         }
 
         /// <summary>
-        /// Modify an inference service to support updates to the listening port, request path, container image, resource configuration, and description. Only passed parameters will be modified, while unpassed parameters remain unchanged.
+        /// This API is used to modify an inference service, including the listening port, request path, container image, resource configuration, and description. Only the parameters passed in are modified, and the parameters not passed in remain unchanged.
         /// </summary>
         /// <param name="req"><see cref="ModifyInferenceServiceRequest"/></param>
         /// <returns><see cref="ModifyInferenceServiceResponse"/></returns>
@@ -4658,7 +4658,7 @@ namespace TencentCloud.Teo.V20220901
         }
 
         /// <summary>
-        /// Modify an inference service to support updates to the listening port, request path, container image, resource configuration, and description. Only passed parameters will be modified, while unpassed parameters remain unchanged.
+        /// This API is used to modify an inference service, including the listening port, request path, container image, resource configuration, and description. Only the parameters passed in are modified, and the parameters not passed in remain unchanged.
         /// </summary>
         /// <param name="req"><see cref="ModifyInferenceServiceRequest"/></param>
         /// <returns><see cref="ModifyInferenceServiceResponse"/></returns>

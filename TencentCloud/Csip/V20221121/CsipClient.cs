@@ -28,7 +28,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1427";
+       private const string sdkVersion = "SDK_NET_3.0.1441";
 
         /// <summary>
         /// Client constructor.
@@ -5479,6 +5479,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPMachineOsListResponse DescribeCWPMachineOsListSync(DescribeCWPMachineOsListRequest req)
         {
             return InternalRequestAsync<DescribeCWPMachineOsListResponse>(req, "DescribeCWPMachineOsList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - port
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePortsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePortsResponse"/></returns>
+        public Task<DescribeCWPMachinePortsResponse> DescribeCWPMachinePorts(DescribeCWPMachinePortsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePortsResponse>(req, "DescribeCWPMachinePorts");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - port
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePortsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePortsResponse"/></returns>
+        public DescribeCWPMachinePortsResponse DescribeCWPMachinePortsSync(DescribeCWPMachinePortsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePortsResponse>(req, "DescribeCWPMachinePorts")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -28,7 +28,7 @@ namespace TencentCloud.Intlpartnersmgt.V20220928
 
        private const string endpoint = "intlpartnersmgt.intl.tencentcloudapi.com";
        private const string version = "2022-09-28";
-       private const string sdkVersion = "SDK_NET_3.0.1384";
+       private const string sdkVersion = "SDK_NET_3.0.1441";
 
         /// <summary>
         /// Client constructor.
@@ -471,6 +471,29 @@ namespace TencentCloud.Intlpartnersmgt.V20220928
         public DescribeCustomerInfoResponse DescribeCustomerInfoSync(DescribeCustomerInfoRequest req)
         {
             return InternalRequestAsync<DescribeCustomerInfoResponse>(req, "DescribeCustomerInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the order list of sub-customers.
+        /// Data before November 20, 2026 does not support querying indirect sub-customer data. When querying direct sub-customer data, the data of both direct and indirect sub-customers is included. Second-level resellers are not supported to query sub-customer data.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomerOrderRequest"/></param>
+        /// <returns><see cref="DescribeCustomerOrderResponse"/></returns>
+        public Task<DescribeCustomerOrderResponse> DescribeCustomerOrder(DescribeCustomerOrderRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomerOrderResponse>(req, "DescribeCustomerOrder");
+        }
+
+        /// <summary>
+        /// This API is used to query the order list of sub-customers.
+        /// Data before November 20, 2026 does not support querying indirect sub-customer data. When querying direct sub-customer data, the data of both direct and indirect sub-customers is included. Second-level resellers are not supported to query sub-customer data.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomerOrderRequest"/></param>
+        /// <returns><see cref="DescribeCustomerOrderResponse"/></returns>
+        public DescribeCustomerOrderResponse DescribeCustomerOrderSync(DescribeCustomerOrderRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomerOrderResponse>(req, "DescribeCustomerOrder")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

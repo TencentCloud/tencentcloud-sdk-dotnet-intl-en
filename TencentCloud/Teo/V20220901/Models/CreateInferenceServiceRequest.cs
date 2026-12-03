@@ -37,7 +37,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+        /// <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
         /// </summary>
         [JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }

@@ -25,79 +25,85 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// Inference service ID.
+        /// <p>Inference service ID.</p>
         /// </summary>
         [JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
-        /// Name of the inference service.
+        /// <p>Inference service name.</p>
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// Description information.
+        /// <p>Description.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+        /// <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
         /// </summary>
         [JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
-        /// Request path list for the inference service. Supports up to 20 paths.
+        /// <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
         /// </summary>
         [JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
-        /// Container configuration of the inference service.
+        /// <p>Container configuration of the inference service.</p>
         /// </summary>
         [JsonProperty("Containers")]
         public InferenceContainerConfig[] Containers{ get; set; }
 
         /// <summary>
-        /// Resource configuration of the inference service.
+        /// <p>Resource configuration of the inference service.</p>
         /// </summary>
         [JsonProperty("ResourceConfig")]
         public InferenceResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
-        /// Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+        /// <p>Affinity configuration of the inference service.</p>
+        /// </summary>
+        [JsonProperty("AffinityConfig")]
+        public InferenceAffinityConfig AffinityConfig{ get; set; }
+
+        /// <summary>
+        /// <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+        /// <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
         /// </summary>
         [JsonProperty("ScalingStatus")]
         public string ScalingStatus{ get; set; }
 
         /// <summary>
-        /// Number of currently running instances.
+        /// <p>Number of currently running instances.</p>
         /// </summary>
         [JsonProperty("CurrentInstanceCount")]
         public long? CurrentInstanceCount{ get; set; }
 
         /// <summary>
-        /// Inference access address. You can access the underlying model for reasoning via links.
+        /// <p>Inference access address. You can access the underlying model for inference through this link.</p>
         /// </summary>
         [JsonProperty("InferenceURL")]
         public string InferenceURL{ get; set; }
 
         /// <summary>
-        /// Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+        /// <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+        /// <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
@@ -115,6 +121,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamArraySimple(map, prefix + "RequestPaths.", this.RequestPaths);
             this.SetParamArrayObj(map, prefix + "Containers.", this.Containers);
             this.SetParamObj(map, prefix + "ResourceConfig.", this.ResourceConfig);
+            this.SetParamObj(map, prefix + "AffinityConfig.", this.AffinityConfig);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "ScalingStatus", this.ScalingStatus);
             this.SetParamSimple(map, prefix + "CurrentInstanceCount", this.CurrentInstanceCount);
