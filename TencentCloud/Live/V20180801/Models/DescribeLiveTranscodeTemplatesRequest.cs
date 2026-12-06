@@ -24,12 +24,21 @@ namespace TencentCloud.Live.V20180801.Models
     public class DescribeLiveTranscodeTemplatesRequest : AbstractModel
     {
         
+        /// <summary>
+        /// Transcoding template type. Default value: 0.
+        /// 0: Standard transcoding template.
+        /// 1: Adaptive bitrate transcoding template.
+        /// </summary>
+        [JsonProperty("TemplateType")]
+        public long? TemplateType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "TemplateType", this.TemplateType);
         }
     }
 }

@@ -25,25 +25,25 @@ namespace TencentCloud.Cls.V20201016.Models
     {
         
         /// <summary>
-        /// <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+        /// <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
         /// </summary>
         [JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
-        /// <p>Incremental return value. This field is used when streaming.</p>
+        /// <p>Incremental return value, used for streaming calls.</p>
         /// </summary>
         [JsonProperty("Delta")]
         public Delta Delta{ get; set; }
 
         /// <summary>
-        /// <p>Return value, used when Non-streaming calls.</p>
+        /// <p>Return value, used for non-streaming calls.</p>
         /// </summary>
         [JsonProperty("Message")]
         public Message Message{ get; set; }
 
         /// <summary>
-        /// <p>Index value. This field is used when streaming.</p>
+        /// <p>Index value, used for streaming calls.</p>
         /// </summary>
         [JsonProperty("Index")]
         public long? Index{ get; set; }

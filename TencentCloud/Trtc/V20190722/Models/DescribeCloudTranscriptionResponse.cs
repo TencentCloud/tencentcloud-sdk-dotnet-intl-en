@@ -25,7 +25,7 @@ namespace TencentCloud.Trtc.V20190722.Models
     {
         
         /// <summary>
-        /// Time of starting the transcription task.
+        /// The time when the transcription task starts.
         /// </summary>
         [JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }

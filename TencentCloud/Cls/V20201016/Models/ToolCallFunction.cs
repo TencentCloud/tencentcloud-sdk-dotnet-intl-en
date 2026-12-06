@@ -31,7 +31,7 @@ namespace TencentCloud.Cls.V20201016.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Function parameter, usually a json string</p>
+        /// <p>Function parameter, generally a json string</p>
         /// </summary>
         [JsonProperty("Arguments")]
         public string Arguments{ get; set; }

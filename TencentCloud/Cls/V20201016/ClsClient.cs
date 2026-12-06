@@ -28,7 +28,7 @@ namespace TencentCloud.Cls.V20201016
 
        private const string endpoint = "cls.intl.tencentcloudapi.com";
        private const string version = "2020-10-16";
-       private const string sdkVersion = "SDK_NET_3.0.1427";
+       private const string sdkVersion = "SDK_NET_3.0.1442";
 
         /// <summary>
         /// Client constructor.
@@ -117,9 +117,9 @@ namespace TencentCloud.Cls.V20201016
         }
 
         /// <summary>
-        /// Call the API to initiate a dialogue request.
-        /// This API supports AI-powered logging features such as intelligently generating retrieval analysis statements.
-        /// Note: When calling this API via SSE streaming, ensure the request domain name is set to cls.ai.tencentcloudapi.com (configurable as cls.ai.internal.tencentcloudapi.com in a private network environment).
+        /// This API is used to initiate a conversation request.
+        /// This API is used to support log service AI features such as intelligently generating search and analysis statements.
+        /// ⚠️Note: When calling this API through SSE streaming, make sure to set the request domain name (Endpoint) to cls.ai.tencentcloudapi.com (in a VPC private network environment, you can configure cls.ai.internal.tencentcloudapi.com).
         /// </summary>
         /// <param name="req"><see cref="ChatCompletionsRequest"/></param>
         /// <returns><see cref="ChatCompletionsResponse"/></returns>
@@ -129,9 +129,9 @@ namespace TencentCloud.Cls.V20201016
         }
 
         /// <summary>
-        /// Call the API to initiate a dialogue request.
-        /// This API supports AI-powered logging features such as intelligently generating retrieval analysis statements.
-        /// Note: When calling this API via SSE streaming, ensure the request domain name is set to cls.ai.tencentcloudapi.com (configurable as cls.ai.internal.tencentcloudapi.com in a private network environment).
+        /// This API is used to initiate a conversation request.
+        /// This API is used to support log service AI features such as intelligently generating search and analysis statements.
+        /// ⚠️Note: When calling this API through SSE streaming, make sure to set the request domain name (Endpoint) to cls.ai.tencentcloudapi.com (in a VPC private network environment, you can configure cls.ai.internal.tencentcloudapi.com).
         /// </summary>
         /// <param name="req"><see cref="ChatCompletionsRequest"/></param>
         /// <returns><see cref="ChatCompletionsResponse"/></returns>

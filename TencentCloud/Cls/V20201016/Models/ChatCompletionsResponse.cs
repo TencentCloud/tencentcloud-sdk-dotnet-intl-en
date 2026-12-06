@@ -31,25 +31,25 @@ namespace TencentCloud.Cls.V20201016.Models
         public ulong? Created{ get; set; }
 
         /// <summary>
-        /// <p>Token statistical information.</p>
+        /// <p>Token usage statistics.</p>
         /// </summary>
         [JsonProperty("Usage")]
         public ChatUsage Usage{ get; set; }
 
         /// <summary>
-        /// <p>Id of the current request.</p>
+        /// <p>Id of this request.</p>
         /// </summary>
         [JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
-        /// <p>Reply content.</p>
+        /// <p>Response content.</p>
         /// </summary>
         [JsonProperty("Choices")]
         public Choice[] Choices{ get; set; }
 
         /// <summary>
-        /// <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+        /// <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
         /// </summary>
         [JsonProperty("Model")]
         public string Model{ get; set; }

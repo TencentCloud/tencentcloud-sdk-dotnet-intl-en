@@ -26,7 +26,7 @@ namespace TencentCloud.Live.V20180801.Models
         
         /// <summary>
         /// Template ID.
-        /// Note: get the template ID in the returned value of the [CreateLiveTranscodeTemplate](https://intl.cloud.tencent.com/document/product/267/32646?from_cn_redirect=1) API call.
+        /// Note: Obtain the template ID from the response of the [CreateLiveTranscodeTemplate](https://www.tencentcloud.com/document/product/267/32646?from_cn_redirect=1) API call.
         /// </summary>
         [JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }

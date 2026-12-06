@@ -28,7 +28,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.intl.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1429";
+       private const string sdkVersion = "SDK_NET_3.0.1442";
 
         /// <summary>
         /// Client constructor.
@@ -527,8 +527,8 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to create a transcoding template. Up to 50 transcoding templates can be created in total. To use a template, you need to call [CreateLiveTranscodeRule](https://intl.cloud.tencent.com/document/product/267/32647?from_cn_redirect=1) to bind the template ID returned by this API to a stream.
-        /// <br>For more information about transcoding, see [Live Remuxing and Transcoding](https://intl.cloud.tencent.com/document/product/267/32736?from_cn_redirect=1).
+        /// This API is used to create a transcoding template. The maximum number of templates is 50. After the template id is returned, call [CreateLiveTranscodeRule](https://www.tencentcloud.com/document/product/267/32647?from_cn_redirect=1) to bind the returned template id to a stream for use.
+        /// <br>Transcoding-related documentation: [Live Remuxing and Transcoding](https://www.tencentcloud.com/document/product/267/32736?from_cn_redirect=1).
         /// </summary>
         /// <param name="req"><see cref="CreateLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="CreateLiveTranscodeTemplateResponse"/></returns>
@@ -538,8 +538,8 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to create a transcoding template. Up to 50 transcoding templates can be created in total. To use a template, you need to call [CreateLiveTranscodeRule](https://intl.cloud.tencent.com/document/product/267/32647?from_cn_redirect=1) to bind the template ID returned by this API to a stream.
-        /// <br>For more information about transcoding, see [Live Remuxing and Transcoding](https://intl.cloud.tencent.com/document/product/267/32736?from_cn_redirect=1).
+        /// This API is used to create a transcoding template. The maximum number of templates is 50. After the template id is returned, call [CreateLiveTranscodeRule](https://www.tencentcloud.com/document/product/267/32647?from_cn_redirect=1) to bind the returned template id to a stream for use.
+        /// <br>Transcoding-related documentation: [Live Remuxing and Transcoding](https://www.tencentcloud.com/document/product/267/32736?from_cn_redirect=1).
         /// </summary>
         /// <param name="req"><see cref="CreateLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="CreateLiveTranscodeTemplateResponse"/></returns>
@@ -639,6 +639,48 @@ namespace TencentCloud.Live.V20180801
         public CreateScreenshotTaskResponse CreateScreenshotTaskSync(CreateScreenshotTaskRequest req)
         {
             return InternalRequestAsync<CreateScreenshotTaskResponse>(req, "CreateScreenshotTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a single subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="CreateSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="CreateSubtitleTemplateResponse"/></returns>
+        public Task<CreateSubtitleTemplateResponse> CreateSubtitleTemplate(CreateSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateSubtitleTemplateResponse>(req, "CreateSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to create a single subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="CreateSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="CreateSubtitleTemplateResponse"/></returns>
+        public CreateSubtitleTemplateResponse CreateSubtitleTemplateSync(CreateSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateSubtitleTemplateResponse>(req, "CreateSubtitleTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a subtitle hotword template.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DeleteCustomDictTemplateResponse"/></returns>
+        public Task<DeleteCustomDictTemplateResponse> DeleteCustomDictTemplate(DeleteCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomDictTemplateResponse>(req, "DeleteCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to delete a subtitle hotword template.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DeleteCustomDictTemplateResponse"/></returns>
+        public DeleteCustomDictTemplateResponse DeleteCustomDictTemplateSync(DeleteCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomDictTemplateResponse>(req, "DeleteCustomDictTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -987,6 +1029,27 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// This API is used to delete a subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DeleteSubtitleTemplateResponse"/></returns>
+        public Task<DeleteSubtitleTemplateResponse> DeleteSubtitleTemplate(DeleteSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteSubtitleTemplateResponse>(req, "DeleteSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to delete a subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DeleteSubtitleTemplateResponse"/></returns>
+        public DeleteSubtitleTemplateResponse DeleteSubtitleTemplateSync(DeleteSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteSubtitleTemplateResponse>(req, "DeleteSubtitleTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to get the playback data of all streams at a specified time point (accurate to the minute).
         /// </summary>
         /// <param name="req"><see cref="DescribeAllStreamPlayInfoListRequest"/></param>
@@ -1046,6 +1109,27 @@ namespace TencentCloud.Live.V20180801
         public DescribeConcurrentRecordStreamNumResponse DescribeConcurrentRecordStreamNumSync(DescribeConcurrentRecordStreamNumRequest req)
         {
             return InternalRequestAsync<DescribeConcurrentRecordStreamNumResponse>(req, "DescribeConcurrentRecordStreamNum")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to return the subtitle hotword template list of the current user.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplatesResponse"/></returns>
+        public Task<DescribeCustomDictTemplatesResponse> DescribeCustomDictTemplates(DescribeCustomDictTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplatesResponse>(req, "DescribeCustomDictTemplates");
+        }
+
+        /// <summary>
+        /// This API is used to return the subtitle hotword template list of the current user.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplatesResponse"/></returns>
+        public DescribeCustomDictTemplatesResponse DescribeCustomDictTemplatesSync(DescribeCustomDictTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplatesResponse>(req, "DescribeCustomDictTemplates")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1785,7 +1869,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to get a single transcoding template.
+        /// This API is used to obtain a single transcoding template.
         /// </summary>
         /// <param name="req"><see cref="DescribeLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="DescribeLiveTranscodeTemplateResponse"/></returns>
@@ -1795,7 +1879,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to get a single transcoding template.
+        /// This API is used to obtain a single transcoding template.
         /// </summary>
         /// <param name="req"><see cref="DescribeLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="DescribeLiveTranscodeTemplateResponse"/></returns>
@@ -1806,7 +1890,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to get the transcoding template list.
+        /// This API is used to obtain the transcoding template list.
         /// </summary>
         /// <param name="req"><see cref="DescribeLiveTranscodeTemplatesRequest"/></param>
         /// <returns><see cref="DescribeLiveTranscodeTemplatesResponse"/></returns>
@@ -1816,7 +1900,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to get the transcoding template list.
+        /// This API is used to obtain the transcoding template list.
         /// </summary>
         /// <param name="req"><see cref="DescribeLiveTranscodeTemplatesRequest"/></param>
         /// <returns><see cref="DescribeLiveTranscodeTemplatesResponse"/></returns>
@@ -2135,6 +2219,48 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// This API is used to obtain a single subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplateResponse"/></returns>
+        public Task<DescribeSubtitleTemplateResponse> DescribeSubtitleTemplate(DescribeSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplateResponse>(req, "DescribeSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to obtain a single subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplateResponse"/></returns>
+        public DescribeSubtitleTemplateResponse DescribeSubtitleTemplateSync(DescribeSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplateResponse>(req, "DescribeSubtitleTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to return the subtitle template list of the current user.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplatesResponse"/></returns>
+        public Task<DescribeSubtitleTemplatesResponse> DescribeSubtitleTemplates(DescribeSubtitleTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplatesResponse>(req, "DescribeSubtitleTemplates");
+        }
+
+        /// <summary>
+        /// This API is used to return the subtitle template list of the current user.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplatesResponse"/></returns>
+        public DescribeSubtitleTemplatesResponse DescribeSubtitleTemplatesSync(DescribeSubtitleTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplatesResponse>(req, "DescribeSubtitleTemplates")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the time shifting details of a specific time period (up to 24 hours). You need to call `DescribeTimeShiftStreamList` first to get the request parameters of this API.
         /// </summary>
         /// <param name="req"><see cref="DescribeTimeShiftRecordDetailRequest"/></param>
@@ -2351,6 +2477,27 @@ namespace TencentCloud.Live.V20180801
         public ForbidLiveStreamResponse ForbidLiveStreamSync(ForbidLiveStreamRequest req)
         {
             return InternalRequestAsync<ForbidLiveStreamResponse>(req, "ForbidLiveStream")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a custom lexicon template.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="ModifyCustomDictTemplateResponse"/></returns>
+        public Task<ModifyCustomDictTemplateResponse> ModifyCustomDictTemplate(ModifyCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomDictTemplateResponse>(req, "ModifyCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to create a custom lexicon template.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="ModifyCustomDictTemplateResponse"/></returns>
+        public ModifyCustomDictTemplateResponse ModifyCustomDictTemplateSync(ModifyCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomDictTemplateResponse>(req, "ModifyCustomDictTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2573,7 +2720,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to modify the transcoding template configuration.
+        /// This API is used to modify a transcoding template configuration.
         /// </summary>
         /// <param name="req"><see cref="ModifyLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="ModifyLiveTranscodeTemplateResponse"/></returns>
@@ -2583,13 +2730,34 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// This API is used to modify the transcoding template configuration.
+        /// This API is used to modify a transcoding template configuration.
         /// </summary>
         /// <param name="req"><see cref="ModifyLiveTranscodeTemplateRequest"/></param>
         /// <returns><see cref="ModifyLiveTranscodeTemplateResponse"/></returns>
         public ModifyLiveTranscodeTemplateResponse ModifyLiveTranscodeTemplateSync(ModifyLiveTranscodeTemplateRequest req)
         {
             return InternalRequestAsync<ModifyLiveTranscodeTemplateResponse>(req, "ModifyLiveTranscodeTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify a subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySubtitleTemplateRequest"/></param>
+        /// <returns><see cref="ModifySubtitleTemplateResponse"/></returns>
+        public Task<ModifySubtitleTemplateResponse> ModifySubtitleTemplate(ModifySubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifySubtitleTemplateResponse>(req, "ModifySubtitleTemplate");
+        }
+
+        /// <summary>
+        /// This API is used to modify a subtitle template.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySubtitleTemplateRequest"/></param>
+        /// <returns><see cref="ModifySubtitleTemplateResponse"/></returns>
+        public ModifySubtitleTemplateResponse ModifySubtitleTemplateSync(ModifySubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifySubtitleTemplateResponse>(req, "ModifySubtitleTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

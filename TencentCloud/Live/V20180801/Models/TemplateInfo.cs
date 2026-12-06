@@ -25,169 +25,166 @@ namespace TencentCloud.Live.V20180801.Models
     {
         
         /// <summary>
-        /// Codec: h264/h265/origin. Default value: h264.
-        /// 
-        /// origin: keep the original codec.
+        /// <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
         /// </summary>
         [JsonProperty("Vcodec")]
         public string Vcodec{ get; set; }
 
         /// <summary>
-        /// Video bitrate. Value range: 0–8,000 Kbps.
-        /// If the value is 0, the original bitrate will be retained.
-        /// Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
+        /// <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
         /// </summary>
         [JsonProperty("VideoBitrate")]
         public long? VideoBitrate{ get; set; }
 
         /// <summary>
-        /// Audio codec: aac. Default value: aac.
-        /// Note: This parameter will not take effect for now and will be supported soon.
+        /// <p>Audio coding. Default value: Auto.</p>
         /// </summary>
         [JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
-        /// Audio bitrate. Value range: 0–500 Kbps.
-        /// 0 by default.
+        /// <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
         /// </summary>
         [JsonProperty("AudioBitrate")]
         public long? AudioBitrate{ get; set; }
 
         /// <summary>
-        /// Width. Default value: 0.
-        /// Value range: [0-3,000].
-        /// The value must be a multiple of 2. The original width is 0.
+        /// <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
         /// </summary>
         [JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
-        /// Height. Default value: 0.
-        /// Value range: [0-3,000].
-        /// The value must be a multiple of 2. The original width is 0.
+        /// <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
         /// </summary>
         [JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
-        /// Frame rate. Default value: 0.
-        /// Range: 0-60 Fps.
+        /// <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
         /// </summary>
         [JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
-        /// Keyframe interval, unit: second.
-        /// Original interval by default
-        /// Range: 2-6
+        /// <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
         /// </summary>
         [JsonProperty("Gop")]
         public long? Gop{ get; set; }
 
         /// <summary>
-        /// Rotation angle. Default value: 0.
-        /// Value range: 0, 90, 180, 270
+        /// <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
         /// </summary>
         [JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
 
         /// <summary>
-        /// Encoding quality:
-        /// baseline/main/high. Default value: baseline.
+        /// <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
         /// </summary>
         [JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
-        /// Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-        /// 0: no, 1: yes
-        /// Default value: 0.
+        /// <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
         [JsonProperty("BitrateToOrig")]
         public long? BitrateToOrig{ get; set; }
 
         /// <summary>
-        /// Whether to use the original height when the set height is higher than the original height.
-        /// 0: no, 1: yes
-        /// Default value: 0.
+        /// <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
         [JsonProperty("HeightToOrig")]
         public long? HeightToOrig{ get; set; }
 
         /// <summary>
-        /// Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-        /// 0: no, 1: yes
-        /// Default value: 0.
+        /// <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
         [JsonProperty("FpsToOrig")]
         public long? FpsToOrig{ get; set; }
 
         /// <summary>
-        /// Whether to keep the video. 0: no; 1: yes.
+        /// <p>Whether to keep the video. 0: No; 1: Yes.</p>
         /// </summary>
         [JsonProperty("NeedVideo")]
         public long? NeedVideo{ get; set; }
 
         /// <summary>
-        /// Whether to keep the audio. 0: no; 1: yes.
+        /// <p>Whether to keep the audio. 0: No; 1: Yes.</p>
         /// </summary>
         [JsonProperty("NeedAudio")]
         public long? NeedAudio{ get; set; }
 
         /// <summary>
-        /// Template ID.
+        /// <p>Template ID.</p>
         /// </summary>
         [JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
-        /// Template name.
+        /// <p>Template name.</p>
         /// </summary>
         [JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
-        /// Template description.
+        /// <p>Template description.</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
+        /// <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
         [JsonProperty("AiTransCode")]
         public long? AiTransCode{ get; set; }
 
         /// <summary>
-        /// Bitrate compression ratio of top speed code video.
-        /// Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-        /// 
-        /// Value range: 0.0-0.5.
+        /// <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
         /// </summary>
         [JsonProperty("AdaptBitratePercent")]
         public float? AdaptBitratePercent{ get; set; }
 
         /// <summary>
-        /// Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-        /// Note: this field may return `null`, indicating that no valid value is obtained.
+        /// <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
         [JsonProperty("ShortEdgeAsHeight")]
         public long? ShortEdgeAsHeight{ get; set; }
 
         /// <summary>
-        /// The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
         /// </summary>
         [JsonProperty("DRMType")]
         public string DRMType{ get; set; }
 
         /// <summary>
-        /// The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
         /// </summary>
         [JsonProperty("DRMTracks")]
         public string DRMTracks{ get; set; }
+
+        /// <summary>
+        /// <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+        /// </summary>
+        [JsonProperty("IsAdaptiveBitRate")]
+        public long? IsAdaptiveBitRate{ get; set; }
+
+        /// <summary>
+        /// <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+        /// </summary>
+        [JsonProperty("AdaptiveChildren")]
+        public ChildTemplateInfo[] AdaptiveChildren{ get; set; }
+
+        /// <summary>
+        /// <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+        /// </summary>
+        [JsonProperty("AudienceDrivenTranscode")]
+        public long? AudienceDrivenTranscode{ get; set; }
+
+        /// <summary>
+        /// <p>Threshold of the number of viewers for on-demand transcoding.</p>
+        /// </summary>
+        [JsonProperty("AudienceThreshold")]
+        public long? AudienceThreshold{ get; set; }
 
 
         /// <summary>
@@ -218,6 +215,10 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "ShortEdgeAsHeight", this.ShortEdgeAsHeight);
             this.SetParamSimple(map, prefix + "DRMType", this.DRMType);
             this.SetParamSimple(map, prefix + "DRMTracks", this.DRMTracks);
+            this.SetParamSimple(map, prefix + "IsAdaptiveBitRate", this.IsAdaptiveBitRate);
+            this.SetParamArrayObj(map, prefix + "AdaptiveChildren.", this.AdaptiveChildren);
+            this.SetParamSimple(map, prefix + "AudienceDrivenTranscode", this.AudienceDrivenTranscode);
+            this.SetParamSimple(map, prefix + "AudienceThreshold", this.AudienceThreshold);
         }
     }
 }

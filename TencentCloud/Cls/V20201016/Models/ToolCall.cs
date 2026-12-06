@@ -31,7 +31,7 @@ namespace TencentCloud.Cls.V20201016.Models
         public string Id{ get; set; }
 
         /// <summary>
-        /// <p>Invocation type of the tool, currently only support function</p>
+        /// <p>Tool call type. Currently, only function is supported.</p>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
@@ -48,6 +48,12 @@ namespace TencentCloud.Cls.V20201016.Models
         [JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
+        /// <summary>
+        /// <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+        /// </summary>
+        [JsonProperty("ThoughtSignature")]
+        public string ThoughtSignature{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -58,6 +64,7 @@ namespace TencentCloud.Cls.V20201016.Models
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamObj(map, prefix + "Function.", this.Function);
             this.SetParamSimple(map, prefix + "Index", this.Index);
+            this.SetParamSimple(map, prefix + "ThoughtSignature", this.ThoughtSignature);
         }
     }
 }

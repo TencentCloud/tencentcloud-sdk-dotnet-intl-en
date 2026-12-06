@@ -25,7 +25,7 @@ namespace TencentCloud.Faceid.V20180301.Models
     {
         
         /// <summary>
-        /// <p>Returned results</p>
+        /// <p>Response result</p>
         /// </summary>
         [JsonProperty("Result")]
         public string Result{ get; set; }

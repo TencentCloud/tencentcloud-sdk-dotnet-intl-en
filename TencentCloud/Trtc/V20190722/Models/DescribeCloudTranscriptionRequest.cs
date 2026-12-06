@@ -31,7 +31,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
-        /// The unique Id of the transcription task will be returned upon successful startup.
+        /// The unique Id of the transcription task will be returned upon creation.
         /// </summary>
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }
