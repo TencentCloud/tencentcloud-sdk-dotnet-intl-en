@@ -28,7 +28,7 @@ namespace TencentCloud.Tcsas.V20250106
 
        private const string endpoint = "tcsas.intl.tencentcloudapi.com";
        private const string version = "2025-01-06";
-       private const string sdkVersion = "SDK_NET_3.0.1395";
+       private const string sdkVersion = "SDK_NET_3.0.1443";
 
         /// <summary>
         /// Client constructor.
@@ -936,6 +936,132 @@ namespace TencentCloud.Tcsas.V20250106
         }
 
         /// <summary>
+        /// This API is used to query the time series data of ad metrics for a superapp within a specified date range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppAdvertChartRequest"/></param>
+        /// <returns><see cref="DescribeAppAdvertChartResponse"/></returns>
+        public Task<DescribeAppAdvertChartResponse> DescribeAppAdvertChart(DescribeAppAdvertChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppAdvertChartResponse>(req, "DescribeAppAdvertChart");
+        }
+
+        /// <summary>
+        /// This API is used to query the time series data of ad metrics for a superapp within a specified date range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppAdvertChartRequest"/></param>
+        /// <returns><see cref="DescribeAppAdvertChartResponse"/></returns>
+        public DescribeAppAdvertChartResponse DescribeAppAdvertChartSync(DescribeAppAdvertChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppAdvertChartResponse>(req, "DescribeAppAdvertChart")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the rankings of mini programs and mini games in a superapp by the number of active devices and the number of new devices within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppDeviceRankingRequest"/></param>
+        /// <returns><see cref="DescribeAppDeviceRankingResponse"/></returns>
+        public Task<DescribeAppDeviceRankingResponse> DescribeAppDeviceRanking(DescribeAppDeviceRankingRequest req)
+        {
+            return InternalRequestAsync<DescribeAppDeviceRankingResponse>(req, "DescribeAppDeviceRanking");
+        }
+
+        /// <summary>
+        /// This API is used to query the rankings of mini programs and mini games in a superapp by the number of active devices and the number of new devices within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppDeviceRankingRequest"/></param>
+        /// <returns><see cref="DescribeAppDeviceRankingResponse"/></returns>
+        public DescribeAppDeviceRankingResponse DescribeAppDeviceRankingSync(DescribeAppDeviceRankingRequest req)
+        {
+            return InternalRequestAsync<DescribeAppDeviceRankingResponse>(req, "DescribeAppDeviceRanking")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the daily report data of a superapp within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportDetailedDataRequest"/></param>
+        /// <returns><see cref="DescribeAppReportDetailedDataResponse"/></returns>
+        public Task<DescribeAppReportDetailedDataResponse> DescribeAppReportDetailedData(DescribeAppReportDetailedDataRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportDetailedDataResponse>(req, "DescribeAppReportDetailedData");
+        }
+
+        /// <summary>
+        /// This API is used to query the daily report data of a superapp within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportDetailedDataRequest"/></param>
+        /// <returns><see cref="DescribeAppReportDetailedDataResponse"/></returns>
+        public DescribeAppReportDetailedDataResponse DescribeAppReportDetailedDataSync(DescribeAppReportDetailedDataRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportDetailedDataResponse>(req, "DescribeAppReportDetailedData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query overview data for a specified superapp.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportOverviewDataRequest"/></param>
+        /// <returns><see cref="DescribeAppReportOverviewDataResponse"/></returns>
+        public Task<DescribeAppReportOverviewDataResponse> DescribeAppReportOverviewData(DescribeAppReportOverviewDataRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportOverviewDataResponse>(req, "DescribeAppReportOverviewData");
+        }
+
+        /// <summary>
+        /// This API is used to query overview data for a specified superapp.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportOverviewDataRequest"/></param>
+        /// <returns><see cref="DescribeAppReportOverviewDataResponse"/></returns>
+        public DescribeAppReportOverviewDataResponse DescribeAppReportOverviewDataSync(DescribeAppReportOverviewDataRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportOverviewDataResponse>(req, "DescribeAppReportOverviewData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the time-series data of specified metrics in the superapp overview.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportOverviewTrendChartRequest"/></param>
+        /// <returns><see cref="DescribeAppReportOverviewTrendChartResponse"/></returns>
+        public Task<DescribeAppReportOverviewTrendChartResponse> DescribeAppReportOverviewTrendChart(DescribeAppReportOverviewTrendChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportOverviewTrendChartResponse>(req, "DescribeAppReportOverviewTrendChart");
+        }
+
+        /// <summary>
+        /// This API is used to query the time-series data of specified metrics in the superapp overview.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppReportOverviewTrendChartRequest"/></param>
+        /// <returns><see cref="DescribeAppReportOverviewTrendChartResponse"/></returns>
+        public DescribeAppReportOverviewTrendChartResponse DescribeAppReportOverviewTrendChartSync(DescribeAppReportOverviewTrendChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppReportOverviewTrendChartResponse>(req, "DescribeAppReportOverviewTrendChart")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the time-series data of a specified usage metric for a superapp within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppUsageAnalysisTrendChartRequest"/></param>
+        /// <returns><see cref="DescribeAppUsageAnalysisTrendChartResponse"/></returns>
+        public Task<DescribeAppUsageAnalysisTrendChartResponse> DescribeAppUsageAnalysisTrendChart(DescribeAppUsageAnalysisTrendChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppUsageAnalysisTrendChartResponse>(req, "DescribeAppUsageAnalysisTrendChart");
+        }
+
+        /// <summary>
+        /// This API is used to query the time-series data of a specified usage metric for a superapp within a specified time range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAppUsageAnalysisTrendChartRequest"/></param>
+        /// <returns><see cref="DescribeAppUsageAnalysisTrendChartResponse"/></returns>
+        public DescribeAppUsageAnalysisTrendChartResponse DescribeAppUsageAnalysisTrendChartSync(DescribeAppUsageAnalysisTrendChartRequest req)
+        {
+            return InternalRequestAsync<DescribeAppUsageAnalysisTrendChartResponse>(req, "DescribeAppUsageAnalysisTrendChart")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the superapp details.
         /// </summary>
         /// <param name="req"><see cref="DescribeApplicationRequest"/></param>
@@ -1058,6 +1184,27 @@ namespace TencentCloud.Tcsas.V20250106
         public DescribeApplicationSensitiveAPIListResponse DescribeApplicationSensitiveAPIListSync(DescribeApplicationSensitiveAPIListRequest req)
         {
             return InternalRequestAsync<DescribeApplicationSensitiveAPIListResponse>(req, "DescribeApplicationSensitiveAPIList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query usage analytics for a specified superapp within a specified date range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApplicationUsageAnalysisRequest"/></param>
+        /// <returns><see cref="DescribeApplicationUsageAnalysisResponse"/></returns>
+        public Task<DescribeApplicationUsageAnalysisResponse> DescribeApplicationUsageAnalysis(DescribeApplicationUsageAnalysisRequest req)
+        {
+            return InternalRequestAsync<DescribeApplicationUsageAnalysisResponse>(req, "DescribeApplicationUsageAnalysis");
+        }
+
+        /// <summary>
+        /// This API is used to query usage analytics for a specified superapp within a specified date range.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeApplicationUsageAnalysisRequest"/></param>
+        /// <returns><see cref="DescribeApplicationUsageAnalysisResponse"/></returns>
+        public DescribeApplicationUsageAnalysisResponse DescribeApplicationUsageAnalysisSync(DescribeApplicationUsageAnalysisRequest req)
+        {
+            return InternalRequestAsync<DescribeApplicationUsageAnalysisResponse>(req, "DescribeApplicationUsageAnalysis")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

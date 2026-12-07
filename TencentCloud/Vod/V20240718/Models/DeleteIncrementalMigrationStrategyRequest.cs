@@ -25,19 +25,19 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+        /// <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
         [JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
-        /// The bucket ID where the strategy takes effect.
+        /// Bucket ID for policy enforcement.
         /// </summary>
         [JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
-        /// The ID of the incremental migration strategy.
+        /// Incremental migration policy ID.
         /// </summary>
         [JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }

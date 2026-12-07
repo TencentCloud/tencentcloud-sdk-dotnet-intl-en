@@ -25,38 +25,38 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// HTTP header passthrough information.
+        /// HTTP header transparent transmission info.
         /// </summary>
         [JsonProperty("HttpHeaderInfo")]
         public IncrementalMigrationHttpHeaderInfo HttpHeaderInfo{ get; set; }
 
         /// <summary>
-        /// Back-to-source protocol. Valid values:
+        /// Origin-pull protocol. Valid values:
         /// <li>HTTP: Force HTTP;</li>
         /// <li>HTTPS: Force HTTPS;</li>
-        /// <li>FOLLOW: Follow the request protocol.</li>
+        /// <li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
         /// </summary>
         [JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
-        /// Query string passthrough mode. Valid values
-        /// <li>FOLLOW: Fully passthrough;</li>
-        /// <li>IGNORE: No passthrough at all.</li>
+        /// Request parameter passthrough mode. Valid values:
+        /// <li>FOLLOW: All passthrough;</li>
+        /// <li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
         /// </summary>
         [JsonProperty("QueryStringFollowMode")]
         public string QueryStringFollowMode{ get; set; }
 
         /// <summary>
-        /// HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+        /// HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
         /// </summary>
         [JsonProperty("HttpRedirectCode")]
         public ulong? HttpRedirectCode{ get; set; }
 
         /// <summary>
         /// Origin server redirection follow mode. Valid values:
-        /// <li>FOLLOW: Follow origin server redirection;</li>
-        /// <li>IGNORE: Ignore origin server redirection.</li>
+        /// <li>FOLLOW: Follow origin redirection;</li>
+        /// <li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
         /// </summary>
         [JsonProperty("OriginRedirectionFollowMode")]
         public string OriginRedirectionFollowMode{ get; set; }

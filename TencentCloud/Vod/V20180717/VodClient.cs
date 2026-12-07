@@ -28,7 +28,7 @@ namespace TencentCloud.Vod.V20180717
 
        private const string endpoint = "vod.intl.tencentcloudapi.com";
        private const string version = "2018-07-17";
-       private const string sdkVersion = "SDK_NET_3.0.1442";
+       private const string sdkVersion = "SDK_NET_3.0.1443";
 
         /// <summary>
         /// Client constructor.
@@ -5544,7 +5544,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// Use natural language to conduct semantic search on media.
+        /// This API is used to perform semantic search on media using natural language.
         /// </summary>
         /// <param name="req"><see cref="SearchMediaBySemanticsRequest"/></param>
         /// <returns><see cref="SearchMediaBySemanticsResponse"/></returns>
@@ -5554,7 +5554,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// Use natural language to conduct semantic search on media.
+        /// This API is used to perform semantic search on media using natural language.
         /// </summary>
         /// <param name="req"><see cref="SearchMediaBySemanticsRequest"/></param>
         /// <returns><see cref="SearchMediaBySemanticsResponse"/></returns>
@@ -5861,6 +5861,27 @@ namespace TencentCloud.Vod.V20180717
         public VerifyDomainRecordResponse VerifyDomainRecordSync(VerifyDomainRecordRequest req)
         {
             return InternalRequestAsync<VerifyDomainRecordResponse>(req, "VerifyDomainRecord")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to estimate the depth of a video. It takes a video as input and outputs a grayscale depth video, where white indicates near and black indicates far. The depth values are relative depths normalized within a single video. The output storage is controlled by OutputConfig, and the default temporary storage expires after 7 days. After the task is submitted successfully, a task ID is returned, and the result can be queried through DescribeTaskDetail.
+        /// </summary>
+        /// <param name="req"><see cref="VideoDepthEstimationRequest"/></param>
+        /// <returns><see cref="VideoDepthEstimationResponse"/></returns>
+        public Task<VideoDepthEstimationResponse> VideoDepthEstimation(VideoDepthEstimationRequest req)
+        {
+            return InternalRequestAsync<VideoDepthEstimationResponse>(req, "VideoDepthEstimation");
+        }
+
+        /// <summary>
+        /// This API is used to estimate the depth of a video. It takes a video as input and outputs a grayscale depth video, where white indicates near and black indicates far. The depth values are relative depths normalized within a single video. The output storage is controlled by OutputConfig, and the default temporary storage expires after 7 days. After the task is submitted successfully, a task ID is returned, and the result can be queried through DescribeTaskDetail.
+        /// </summary>
+        /// <param name="req"><see cref="VideoDepthEstimationRequest"/></param>
+        /// <returns><see cref="VideoDepthEstimationResponse"/></returns>
+        public VideoDepthEstimationResponse VideoDepthEstimationSync(VideoDepthEstimationRequest req)
+        {
+            return InternalRequestAsync<VideoDepthEstimationResponse>(req, "VideoDepthEstimation")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

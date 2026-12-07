@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+        /// HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
         /// </summary>
         [JsonProperty("HttpStatusCode")]
         public ulong? HttpStatusCode{ get; set; }
 
         /// <summary>
-        /// Object key prefix to trigger back-to-source conditions
+        /// Object key prefix that triggers the origin-pull condition.
         /// </summary>
         [JsonProperty("Prefix")]
         public string Prefix{ get; set; }

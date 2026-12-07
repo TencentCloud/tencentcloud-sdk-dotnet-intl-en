@@ -25,37 +25,37 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// The ID of the incremental migration strategy.
+        /// Policy ID.
         /// </summary>
         [JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
-        /// The name of the incremental migration strategy.
+        /// Policy name.
         /// </summary>
         [JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
-        /// <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+        /// <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
         /// </summary>
         [JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
-        /// The bucket ID where the strategy takes effect.
+        /// Bucket ID for policy enforcement.
         /// </summary>
         [JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
-        /// Source type.
+        /// Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
         /// </summary>
         [JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
-        /// Incremental migration HTTP origin source configuration.
+        /// Origin server configuration.
         /// </summary>
         [JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }

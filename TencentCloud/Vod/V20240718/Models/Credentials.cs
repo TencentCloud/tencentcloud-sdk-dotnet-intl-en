@@ -25,25 +25,25 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Access Key ID.
+        /// <p>Access credential ID.</p>
         /// </summary>
         [JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
-        /// Secret Access Key.
+        /// <p>Access credential Key.</p>
         /// </summary>
         [JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
         /// <summary>
-        /// The session token length depends on the binding policy and is no longer than 4096 bytes.
+        /// <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
         /// </summary>
         [JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
-        /// The expiration time of the credentials.
+        /// <p>Expiration time of the access credential.</p>
         /// </summary>
         [JsonProperty("Expiration")]
         public string Expiration{ get; set; }

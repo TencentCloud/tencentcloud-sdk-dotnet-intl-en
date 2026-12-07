@@ -25,32 +25,32 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+        /// <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
         [JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
-        /// The bucket ID where the strategy takes effect.
+        /// Bucket ID for policy enforcement.
         /// </summary>
         [JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
-        /// Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+        /// Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
         /// </summary>
         [JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
-        /// Source type. Valid values: 
-        /// <li>HTTP: the source type is HTTP.</li>
+        /// Origin server type. Valid values:
+        /// <li>HTTP: HTTP source.</li>
         /// </summary>
         [JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
-        /// Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+        /// Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
         /// </summary>
         [JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }

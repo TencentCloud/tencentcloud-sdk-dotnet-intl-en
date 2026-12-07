@@ -25,22 +25,23 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+        /// <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
         [JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
-        /// Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+        /// Storage region must be a region supported by the system.
+        /// You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
         /// </summary>
         [JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
-        /// The name of the storage.
-        /// <li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-        /// <li>The storage name cannot start or end with a "-".</li>
-        /// <li>The maximum length of the storage name is 64 characters.</li>
+        /// Storage name.
+        /// <li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+        /// <li>Storage naming cannot begin or end with "-".</li>
+        /// <li>The maximum length of a storage name is 64 characters.</li>
         /// </summary>
         [JsonProperty("StorageName")]
         public string StorageName{ get; set; }

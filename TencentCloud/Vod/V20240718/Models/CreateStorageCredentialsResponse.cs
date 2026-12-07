@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Credentials.
+        /// <p>Temporary access credentials.</p>
         /// </summary>
         [JsonProperty("Credentials")]
         public Credentials Credentials{ get; set; }

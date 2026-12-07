@@ -31,7 +31,7 @@ namespace TencentCloud.Vod.V20240718.Models
         public IncrementalMigrationOriginPrefixConfig PrefixConfig{ get; set; }
 
         /// <summary>
-        /// File 	suffix configuration.
+        /// File suffix configuration.
         /// </summary>
         [JsonProperty("SuffixConfig")]
         public IncrementalMigrationOriginSuffixConfig SuffixConfig{ get; set; }

@@ -28,7 +28,7 @@ namespace TencentCloud.Vod.V20240718
 
        private const string endpoint = "vod.intl.tencentcloudapi.com";
        private const string version = "2024-07-18";
-       private const string sdkVersion = "SDK_NET_3.0.1442";
+       private const string sdkVersion = "SDK_NET_3.0.1443";
 
         /// <summary>
         /// Client constructor.
@@ -54,7 +54,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Create an incremental migration strategy for the storage of the professional application.
+        /// Create an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="CreateIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="CreateIncrementalMigrationStrategyResponse"/></returns>
@@ -64,7 +64,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Create an incremental migration strategy for the storage of the professional application.
+        /// Create an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="CreateIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="CreateIncrementalMigrationStrategyResponse"/></returns>
@@ -75,12 +75,12 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// This API is used to create storage for professional applications.
+        /// This API is used to create a bucket for professional edition applications.
         /// 
         /// Note:
-        /// - This API is exclusively for professional applications.
-        /// - When a customer creates a VOD professional application, the system automatically enables storage in certain regions by default. If the customer needs to enable storage in other regions, they can do so using this API.
-        /// - All storage regions and the regions where storage have already been enabled can be queried using the [DescribeStorageRegions](https://cloud.tencent.com/document/product/266/72480) API.
+        /// -This interface is only used for professional applications.
+        /// -When a customer creates a professional edition application for video-on-demand (VOD), the system default enables storage in partial regions for customers. If users need to enable storage in other regions, they can use this API.
+        /// -You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
         /// </summary>
         /// <param name="req"><see cref="CreateStorageRequest"/></param>
         /// <returns><see cref="CreateStorageResponse"/></returns>
@@ -90,12 +90,12 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// This API is used to create storage for professional applications.
+        /// This API is used to create a bucket for professional edition applications.
         /// 
         /// Note:
-        /// - This API is exclusively for professional applications.
-        /// - When a customer creates a VOD professional application, the system automatically enables storage in certain regions by default. If the customer needs to enable storage in other regions, they can do so using this API.
-        /// - All storage regions and the regions where storage have already been enabled can be queried using the [DescribeStorageRegions](https://cloud.tencent.com/document/product/266/72480) API.
+        /// -This interface is only used for professional applications.
+        /// -When a customer creates a professional edition application for video-on-demand (VOD), the system default enables storage in partial regions for customers. If users need to enable storage in other regions, they can use this API.
+        /// -You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
         /// </summary>
         /// <param name="req"><see cref="CreateStorageRequest"/></param>
         /// <returns><see cref="CreateStorageResponse"/></returns>
@@ -106,7 +106,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// The API is used to generate access credentials for VOD professional applications, such as generating credentials for client uploads.
+        /// This API is used to generate temporary access credentials for professional applications based on specified policies, such as temporary credentials for client upload.
         /// </summary>
         /// <param name="req"><see cref="CreateStorageCredentialsRequest"/></param>
         /// <returns><see cref="CreateStorageCredentialsResponse"/></returns>
@@ -116,7 +116,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// The API is used to generate access credentials for VOD professional applications, such as generating credentials for client uploads.
+        /// This API is used to generate temporary access credentials for professional applications based on specified policies, such as temporary credentials for client upload.
         /// </summary>
         /// <param name="req"><see cref="CreateStorageCredentialsRequest"/></param>
         /// <returns><see cref="CreateStorageCredentialsResponse"/></returns>
@@ -127,7 +127,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Delete the incremental migration strategy.
+        /// Delete an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="DeleteIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="DeleteIncrementalMigrationStrategyResponse"/></returns>
@@ -137,7 +137,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Delete the incremental migration strategy.
+        /// Delete an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="DeleteIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="DeleteIncrementalMigrationStrategyResponse"/></returns>
@@ -148,7 +148,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Describe the information of the incremental migration strategy.
+        /// Query incremental migration policy information.
         /// </summary>
         /// <param name="req"><see cref="DescribeIncrementalMigrationStrategyInfosRequest"/></param>
         /// <returns><see cref="DescribeIncrementalMigrationStrategyInfosResponse"/></returns>
@@ -158,7 +158,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Describe the information of the incremental migration strategy.
+        /// Query incremental migration policy information.
         /// </summary>
         /// <param name="req"><see cref="DescribeIncrementalMigrationStrategyInfosRequest"/></param>
         /// <returns><see cref="DescribeIncrementalMigrationStrategyInfosResponse"/></returns>
@@ -169,9 +169,10 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// This API is used to query bucket information in the professional application, and it also supports paginated queries.
+        /// This API is used to query bucket info in the professional application and simultaneously support paging query.
+        /// 
         /// Note:
-        /// - This API is exclusively for use in the professional application.
+        /// -This interface is only used for professional applications.
         /// </summary>
         /// <param name="req"><see cref="DescribeStorageRequest"/></param>
         /// <returns><see cref="DescribeStorageResponse"/></returns>
@@ -181,9 +182,10 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// This API is used to query bucket information in the professional application, and it also supports paginated queries.
+        /// This API is used to query bucket info in the professional application and simultaneously support paging query.
+        /// 
         /// Note:
-        /// - This API is exclusively for use in the professional application.
+        /// -This interface is only used for professional applications.
         /// </summary>
         /// <param name="req"><see cref="DescribeStorageRequest"/></param>
         /// <returns><see cref="DescribeStorageResponse"/></returns>
@@ -194,7 +196,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Modify the information of incremental migration strategy.
+        /// Create an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="ModifyIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="ModifyIncrementalMigrationStrategyResponse"/></returns>
@@ -204,7 +206,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// Modify the information of incremental migration strategy.
+        /// Create an incremental migration policy.
         /// </summary>
         /// <param name="req"><see cref="ModifyIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="ModifyIncrementalMigrationStrategyResponse"/></returns>

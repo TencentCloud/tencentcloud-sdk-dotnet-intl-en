@@ -37,6 +37,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public string[] ProcedureTaskIds{ get; set; }
 
         /// <summary>
+        /// <p>Input video duration.</p>
+        /// </summary>
+        [JsonProperty("TotalInputVideoDuration")]
+        public ulong? TotalInputVideoDuration{ get; set; }
+
+        /// <summary>
         /// <p>Usage information of AIGC video tasks.</p>
         /// </summary>
         [JsonProperty("Usage")]
@@ -50,6 +56,7 @@ namespace TencentCloud.Vod.V20180717.Models
         {
             this.SetParamArrayObj(map, prefix + "FileInfos.", this.FileInfos);
             this.SetParamArraySimple(map, prefix + "ProcedureTaskIds.", this.ProcedureTaskIds);
+            this.SetParamSimple(map, prefix + "TotalInputVideoDuration", this.TotalInputVideoDuration);
             this.SetParamObj(map, prefix + "Usage.", this.Usage);
         }
     }

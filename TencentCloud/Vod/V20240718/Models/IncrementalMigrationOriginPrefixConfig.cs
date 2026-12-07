@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+        /// Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
         /// </summary>
         [JsonProperty("Prefix")]
         public string Prefix{ get; set; }

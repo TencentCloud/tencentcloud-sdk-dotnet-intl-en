@@ -25,37 +25,39 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// The ID of bucket.
+        /// Bucket ID.
         /// </summary>
         [JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
-        /// The name of bucket.
+        /// Storage name.
         /// </summary>
         [JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
-        /// The region of storage.
+        /// Storage region.
         /// </summary>
         [JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
-        /// The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+        /// Storage state of the public network origin server access domain. Valid values:
+        /// <li>ONLINE: in effect;</li>
+        /// <li>DEPLOYING: Deployment in progress.</li>
         /// </summary>
         [JsonProperty("InternetAccessDomainStatus")]
         public string InternetAccessDomainStatus{ get; set; }
 
         /// <summary>
-        /// The internet access domain name of storage.
+        /// Access domain of the public network origin server.
         /// </summary>
         [JsonProperty("InternetAccessDomain")]
         public string InternetAccessDomain{ get; set; }
 
         /// <summary>
-        /// The creation time of the storage.
+        /// Creation time of the storage.
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }

@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Incremental migration source address information.
+        /// Incremental migration origin server address info.
         /// </summary>
         [JsonProperty("EndpointInfo")]
         public IncrementalMigrationHttpEndpointInfo EndpointInfo{ get; set; }
 
         /// <summary>
-        /// Incremental migration source file information.
+        /// Incremental migration origin server file info.
         /// </summary>
         [JsonProperty("FileInfo")]
         public IncrementalMigrationOriginFileInfo FileInfo{ get; set; }

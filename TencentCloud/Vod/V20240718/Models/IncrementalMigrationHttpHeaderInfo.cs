@@ -25,22 +25,22 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// HTTP Header Passthrough Mode. Values valid:
-        /// <li>FOLLOW_ALL: Pass through all header information;<\li>
-        /// <li>FOLLOW_PART: Pass through partial header information;<\li>
-        /// <li>IGNORE_PART: Ignore partial header information.<\li>
+        /// Http Header passthrough mode. Valid values:
+        /// <li>FOLLOW_ALL: Pass through ALL header information.</li>
+        /// <li>FOLLOW_PART: Pass through partial header info;</li>
+        /// <li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
         /// </summary>
         [JsonProperty("HeaderFollowMode")]
         public string HeaderFollowMode{ get; set; }
 
         /// <summary>
-        /// Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+        /// Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
         /// </summary>
         [JsonProperty("FollowHttpHeaderKeySet")]
         public string[] FollowHttpHeaderKeySet{ get; set; }
 
         /// <summary>
-        /// Add Header Key-Value Pair Collection.
+        /// Add new collection of key-value pairs for Header.
         /// </summary>
         [JsonProperty("NewHttpHeaderSet")]
         public IncrementalMigrationHttpHeader[] NewHttpHeaderSet{ get; set; }

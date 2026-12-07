@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Total count of matched strategies.
+        /// Total quantity.
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// Information of all matched strategies.
+        /// Policy information collection.
         /// </summary>
         [JsonProperty("StrategyInfoSet")]
         public IncrementalMigrationStrategyInfo[] StrategyInfoSet{ get; set; }

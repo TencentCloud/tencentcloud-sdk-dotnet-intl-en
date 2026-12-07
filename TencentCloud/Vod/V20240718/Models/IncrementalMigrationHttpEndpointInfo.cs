@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Address information, supporting domain names or IP addresses.
+        /// Address information supports IP address.
         /// </summary>
         [JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
-        /// Backup address information.
+        /// Backup address info.
         /// </summary>
         [JsonProperty("StandbyEndpointSet")]
         public string[] StandbyEndpointSet{ get; set; }

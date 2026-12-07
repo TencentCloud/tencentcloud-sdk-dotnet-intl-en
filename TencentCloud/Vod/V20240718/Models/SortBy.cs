@@ -25,13 +25,15 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Sort by field
+        /// Order field.
         /// </summary>
         [JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
-        /// Sorting order. Valid values: Asc (ascending), Desc (descending)
+        /// Sorting method. Optional values:
+        /// <li>Asc: ascending order;</li>
+        /// <li>Desc: descending order.</li>
         /// </summary>
         [JsonProperty("Order")]
         public string Order{ get; set; }

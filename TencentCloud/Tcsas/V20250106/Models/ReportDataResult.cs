@@ -25,28 +25,25 @@ namespace TencentCloud.Tcsas.V20250106.Models
     {
         
         /// <summary>
-        /// Result data in Base64 encoding.
+        /// <p>Base64-encoded result data.</p>
         /// </summary>
         [JsonProperty("DataResult")]
         public string DataResult{ get; set; }
 
         /// <summary>
-        /// Executed SQL.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Executed SQL statement.</p>
         /// </summary>
         [JsonProperty("ExecSql")]
         public string ExecSql{ get; set; }
 
         /// <summary>
-        /// Execution time.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Execution duration, in milliseconds.</p>
         /// </summary>
         [JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
-        /// Query index ID.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Metric ID.</p>
         /// </summary>
         [JsonProperty("IndexId")]
         public string IndexId{ get; set; }

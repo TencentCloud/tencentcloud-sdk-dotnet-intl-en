@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// The unique identifier ID of the storage bucket.
+        /// Bucket ID.
         /// </summary>
         [JsonProperty("BucketId")]
         public string BucketId{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// The ID of the incremental migration strategy.
+        /// Incremental migration policy ID.
         /// </summary>
         [JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }

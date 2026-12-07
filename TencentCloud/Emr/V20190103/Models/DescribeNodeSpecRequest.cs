@@ -25,7 +25,7 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+        /// <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
         /// </summary>
         [JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
@@ -72,6 +72,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
+        /// <summary>
+        /// <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+        /// </summary>
+        [JsonProperty("NativeNodeType")]
+        public string NativeNodeType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -86,6 +92,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "SceneName", this.SceneName);
             this.SetParamSimple(map, prefix + "ResourceBaseType", this.ResourceBaseType);
             this.SetParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
+            this.SetParamSimple(map, prefix + "NativeNodeType", this.NativeNodeType);
         }
     }
 }

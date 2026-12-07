@@ -99,7 +99,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Henan: Henan.</li>
         /// <li>Hubei: Hubei.</li>
         /// <li>Jiangxi: Jiangxi.</li>
-        /// <li>Hu’nan: Hunan.</li>
+        /// <li>Hu'nan: Hunan.</li>
         /// <li>Guizhou: Guizhou.</li>
         /// <li>Yunnan: Yunnan.</li>
         /// <li>Chongqing: Chongqing.</li>

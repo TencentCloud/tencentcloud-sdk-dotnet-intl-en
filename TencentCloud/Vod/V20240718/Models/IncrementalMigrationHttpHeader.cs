@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Header Key.
+        /// Header key.
         /// </summary>
         [JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// Header Value.
+        /// Header value.
         /// </summary>
         [JsonProperty("Value")]
         public string Value{ get; set; }

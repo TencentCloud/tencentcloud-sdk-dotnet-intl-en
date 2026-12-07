@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+        /// Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
         /// </summary>
         [JsonProperty("ImageContent")]
         public string ImageContent{ get; set; }
@@ -39,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Width{ get; set; }
 
         /// <summary>
-        /// Height of a watermark, supporting two formats: % and px.
+        /// Height of the watermark. Supports two formats: % and px.
         /// <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
         /// <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
         /// </summary>
@@ -48,9 +48,9 @@ namespace TencentCloud.Vod.V20180717.Models
 
         /// <summary>
         /// Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-        /// <li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-        /// <li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-        /// <li>repeat: The watermark loops until the video ends.</li>
+        /// <li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+        /// <li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+        /// <li>repeat: Watermark loops until the video ends.</li>
         /// </summary>
         [JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }

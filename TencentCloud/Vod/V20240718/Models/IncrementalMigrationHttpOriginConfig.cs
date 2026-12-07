@@ -25,27 +25,27 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Origin information for back-to-source.
+        /// Origin server information.
         /// </summary>
         [JsonProperty("OriginInfo")]
         public IncrementalMigrationHttpOriginInfo OriginInfo{ get; set; }
 
         /// <summary>
-        /// Back-to-source parameters.
+        /// Origin parameters.
         /// </summary>
         [JsonProperty("OriginParameter")]
         public IncrementalMigrationHttpOriginParameter OriginParameter{ get; set; }
 
         /// <summary>
-        /// Back-to-source mode. Valid values:
-        /// <li>SYNC: Synchronous back-to-source;</li>
-        /// <li>ASYNC: Asynchronous back-to-source.</li>
+        /// Origin-pull mode. Valid values:
+        /// <li>SYNC: Sync origin-pull;</li>
+        /// <li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
         /// </summary>
         [JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
-        /// Back-to-source conditions.
+        /// Origin-pull condition.
         /// </summary>
         [JsonProperty("OriginCondition")]
         public IncrementalMigrationHttpOriginCondition OriginCondition{ get; set; }

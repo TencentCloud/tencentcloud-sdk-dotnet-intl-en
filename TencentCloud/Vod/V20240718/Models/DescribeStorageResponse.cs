@@ -25,13 +25,13 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// Total count of matched storage.
+        /// The number of eligible storage entries.
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// Information of all matched storage.
+        /// List of eligible storage information.
         /// </summary>
         [JsonProperty("StorageInfoSet")]
         public StorageInfo[] StorageInfoSet{ get; set; }

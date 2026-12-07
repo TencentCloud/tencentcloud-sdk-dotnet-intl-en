@@ -25,8 +25,7 @@ namespace TencentCloud.Vod.V20240718.Models
     {
         
         /// <summary>
-        /// File suffix.
-        /// if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+        /// File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
         /// </summary>
         [JsonProperty("Suffix")]
         public string Suffix{ get; set; }
